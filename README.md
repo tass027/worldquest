@@ -13,6 +13,8 @@
 
 [Overview](#overview) · [Features](#features) · [Screenshots](#screenshots) · [Countries](#countries-and-mini-games) · [How it works](#how-it-works) · [Getting started](#getting-started) · [Roadmap](#roadmap) · [Author](#author)
 
+[Play the game](https://worldquest-game.vercel.app) · [Report a bug](https://github.com/tass027/worldquest/issues)
+
 </div>
 
 ---
@@ -52,7 +54,7 @@ WorldQuest is a web game where the player leads a hero across twelve real countr
 | Heroes | Thirteen heroes with levels, outfits, colors and a special perk for each one. |
 | Story | Dialogue scenes before and after each country, and a final battle against the Shadow Regent. |
 | Rewards | Country cards, research tree, badges, daily and weekly challenges, gem shop. Nothing is sold for real money. |
-| Online | Optional account with cloud save, seasonal leaderboard and live duels between friends (needs the backend). |
+| Online | Optional account with cloud save, seasonal leaderboard and live duels between friends (needs the backend, not part of the public demo yet). |
 | Accessibility | Text size, high contrast, color-blind mode, reduced motion, and right-to-left layout in Arabic. |
 
 ## Screenshots
