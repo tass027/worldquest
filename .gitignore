@@ -1,0 +1,11 @@
+node_modules/
+dist/
+__pycache__/
+*.pyc
+.venv/
+.env
+*.sqlite3
+.pytest_cache/
+coverage/
+staticfiles/
+.ruff_cache/

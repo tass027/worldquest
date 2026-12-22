@@ -1,0 +1,39 @@
+{
+  "_doc": "Playable heroes (fictional). Appearance: painted variants (variant_face_<n>, variant_hair_<n>, look_<outfit>) and a colour applied to the 'accent' hue range (cloak, scarf…). 'unlock' = country id to conquer, or null. Art keys: assets/heroes/<id>/....",
+  "heroes": [
+    { "id": "aria",   "body": "f", "skin": "#e0b08a", "hair": "ponytail", "hairColor": "#2a1c16", "headwear": "none",   "beard": false, "outfit": "ranger",   "color": "red",   "unlock": null, "accent": { "hue": 355 } },
+    { "id": "marco",  "body": "m", "skin": "#d9a27c", "hair": "wavy",     "hairColor": "#4a2e1c", "headwear": "none",   "beard": true,  "outfit": "vanguard", "color": "blue",  "unlock": null, "accent": { "hue": 225 } },
+    { "id": "layla",  "body": "f", "skin": "#c98f6b", "hair": "none",     "hairColor": "#1b1b2e", "headwear": "hijab",  "beard": false, "outfit": "vanguard", "color": "navy",  "unlock": null, "accent": { "hue": 225 } },
+    { "id": "tariq",  "body": "m", "skin": "#a8714e", "hair": "short",    "hairColor": "#1e1612", "headwear": "turban", "beard": true,  "outfit": "nomad",    "color": "sand",  "unlock": null },
+    { "id": "elena",  "body": "f", "skin": "#e8bf9c", "hair": "wavy",     "hairColor": "#5a3420", "headwear": "hat",    "beard": false, "outfit": "corsair",  "color": "red",   "unlock": null, "accent": { "hue": 355 } },
+    { "id": "kenji",  "body": "m", "skin": "#e2b48c", "hair": "ponytail", "hairColor": "#141010", "headwear": "none",   "beard": false, "outfit": "corsair",  "color": "red",   "unlock": null, "accent": { "hue": 355 } },
+    { "id": "malik",  "body": "m", "skin": "#6b4430", "hair": "buzz",     "hairColor": "#120d0b", "headwear": "none",   "beard": true,  "outfit": "tactical", "color": "green", "unlock": null },
+    { "id": "nour",   "body": "f", "skin": "#b98060", "hair": "none",     "hairColor": "#7a1020", "headwear": "hijab",  "beard": false, "outfit": "ranger",   "color": "red",   "unlock": "EGY", "accent": { "hue": 355 } },
+    { "id": "yuki",   "body": "f", "skin": "#f0caa8", "hair": "bob",      "hairColor": "#141414", "headwear": "none",   "beard": false, "outfit": "ranger",   "color": "black", "unlock": "JPN", "accent": { "hue": 355 } },
+    { "id": "rafael", "body": "m", "skin": "#8d5a3b", "hair": "curly",    "hairColor": "#1a120e", "headwear": "none",   "beard": true,  "outfit": "tactical", "color": "green", "unlock": "BRA", "accent": { "hue": 65, "smin": 0.12 } },
+    { "id": "priya",  "body": "f", "skin": "#a66b48", "hair": "braid",    "hairColor": "#120d0b", "headwear": "none",   "beard": false, "outfit": "nomad",    "color": "saffron","unlock": "IND", "accent": { "hue": 185 } },
+    { "id": "mateo",  "body": "m", "skin": "#c48d68", "hair": "wavy",     "hairColor": "#2c1e14", "headwear": "none",   "beard": true,  "outfit": "corsair",  "color": "blue",  "unlock": "ARG", "accent": { "hue": 215 } },
+    { "id": "sasha",  "body": "f", "skin": "#f2d0b4", "hair": "braid",    "hairColor": "#b88a4a", "headwear": "none",   "beard": false, "outfit": "tactical", "color": "steel", "unlock": "RUS" }
+  ],
+  "faces": ["calm", "bold", "smile"],
+  "hairStyles": ["ponytail", "wavy", "short", "bob", "braid", "curly", "buzz"],
+  "headwear": ["none", "hijab", "turban", "hat"],
+  "outfits": [
+    { "id": "ranger",   "unlock": null },
+    { "id": "vanguard", "unlock": null },
+    { "id": "nomad",    "unlock": null },
+    { "id": "corsair",  "unlock": null },
+    { "id": "tactical", "unlock": null },
+    { "id": "tunisia",  "unlock": "TUN" },
+    { "id": "italy",    "unlock": "ITA" },
+    { "id": "france",   "unlock": "FRA" },
+    { "id": "spain",    "unlock": "ESP" },
+    { "id": "egypt",    "unlock": "EGY" },
+    { "id": "japan",    "unlock": "JPN" },
+    { "id": "morocco",  "unlock": "MAR" }
+  ],
+  "colors": {
+    "red": "#a8222b", "blue": "#24509e", "navy": "#1d2a52", "black": "#1e1e22", "sand": "#c9a36a",
+    "green": "#3f5a2e", "steel": "#5f6b78", "saffron": "#d98a1c", "white": "#e8e2d4", "purple": "#5a2a6e"
+  }
+}

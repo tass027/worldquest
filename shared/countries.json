@@ -1,0 +1,156 @@
+{
+  "_doc": "Single source of truth for playable countries, shared by frontend and backend. Strength multipliers: 1 = average, >1 strong, <1 weak. 'requires' = countries that must be conquered first (any one of them).",
+  "regions": [
+    { "id": "mediterranean", "order": 1, "countries": ["TUN", "ITA", "FRA", "ESP", "EGY"] },
+    { "id": "far_east", "order": 2, "countries": ["JPN"] },
+    { "id": "eurasia", "order": 3, "countries": ["RUS"] },
+    { "id": "americas", "order": 4, "countries": ["BRA", "MEX", "ARG"] },
+    { "id": "crossroads", "order": 5, "countries": ["IND", "MAR"] }
+  ],
+  "countries": [
+    {
+      "id": "TUN", "iso2": "TN", "region": "mediterranean", "level": 1, "boss": false,
+      "name": { "en": "Tunisia", "it": "Tunisia", "ar": "تونس", "fr": "Tunisie" },
+      "capital": { "en": "Tunis", "it": "Tunisi", "ar": "تونس", "fr": "Tunis" },
+      "requires": [], "lat": 34.0, "lon": 9.5, "tz": "Africa/Tunis",
+      "minigame": "chkoba", "accent": ["#E70013", "#FFFFFF"],
+      "biome": "desert", "terrain": { "file": "TUN", "scale": 0.006 }, "setting": "oasis",
+      "strength": { "infantry": 1.0, "armor": 0.9, "air": 0.8, "navy": 1.1 },
+      "enemyPower": 900,
+      "localWord": { "word": "Aslema", "meaning": { "en": "Hello", "it": "Ciao", "ar": "مرحبا", "fr": "Bonjour" } },
+      "fact": { "en": "Couscous, Carthage, olive groves", "it": "Couscous, Cartagine, uliveti", "ar": "الكسكسي، قرطاج، غابات الزيتون", "fr": "Couscous, Carthage, oliveraies" }
+    },
+    {
+      "id": "ITA", "iso2": "IT", "region": "mediterranean", "level": 1, "boss": false,
+      "name": { "en": "Italy", "it": "Italia", "ar": "إيطاليا", "fr": "Italie" },
+      "capital": { "en": "Rome", "it": "Roma", "ar": "روما", "fr": "Rome" },
+      "requires": ["TUN"], "lat": 42.8, "lon": 12.5, "tz": "Europe/Rome",
+      "minigame": "scopa", "accent": ["#009246", "#CE2B37"],
+      "biome": "alpine", "terrain": { "file": "ITA", "scale": 0.0016 }, "setting": "ruins",
+      "strength": { "infantry": 1.0, "armor": 1.0, "air": 0.75, "navy": 1.4 },
+      "enemyPower": 1100,
+      "localWord": { "word": "Ciao", "meaning": { "en": "Hello", "it": "Ciao", "ar": "مرحبا", "fr": "Bonjour" } },
+      "fact": { "en": "Pasta, opera, Renaissance", "it": "Pasta, opera lirica, Rinascimento", "ar": "المعكرونة، الأوبرا، عصر النهضة", "fr": "Pâtes, opéra, Renaissance" }
+    },
+    {
+      "id": "FRA", "iso2": "FR", "region": "mediterranean", "level": 2, "boss": false,
+      "name": { "en": "France", "it": "Francia", "ar": "فرنسا", "fr": "France" },
+      "capital": { "en": "Paris", "it": "Parigi", "ar": "باريس", "fr": "Paris" },
+      "requires": ["ITA"], "lat": 46.6, "lon": 2.4, "tz": "Europe/Paris",
+      "minigame": "petanque", "accent": ["#0055A4", "#EF4135"],
+      "biome": "temperate", "terrain": { "file": "FRA", "scale": 0.004 }, "setting": "village",
+      "strength": { "infantry": 1.1, "armor": 1.1, "air": 1.2, "navy": 1.0 },
+      "enemyPower": 1350,
+      "localWord": { "word": "Bonjour", "meaning": { "en": "Good morning", "it": "Buongiorno", "ar": "صباح الخير", "fr": "Bonjour" } },
+      "fact": { "en": "Bread, museums, lavender fields", "it": "Pane, musei, campi di lavanda", "ar": "الخبز، المتاحف، حقول الخزامى", "fr": "Pain, musées, champs de lavande" }
+    },
+    {
+      "id": "ESP", "iso2": "ES", "region": "mediterranean", "level": 2, "boss": false,
+      "name": { "en": "Spain", "it": "Spagna", "ar": "إسبانيا", "fr": "Espagne" },
+      "capital": { "en": "Madrid", "it": "Madrid", "ar": "مدريد", "fr": "Madrid" },
+      "requires": ["FRA"], "lat": 40.2, "lon": -3.7, "tz": "Europe/Madrid",
+      "minigame": "dominoes", "accent": ["#AA151B", "#F1BF00"],
+      "biome": "mediterranean", "terrain": { "file": "ESP", "scale": 0.0016 }, "setting": "fortress",
+      "strength": { "infantry": 1.2, "armor": 0.9, "air": 1.0, "navy": 1.1 },
+      "enemyPower": 1450,
+      "localWord": { "word": "Hola", "meaning": { "en": "Hello", "it": "Ciao", "ar": "مرحبا", "fr": "Salut" } },
+      "fact": { "en": "Paella, flamenco, the Alhambra", "it": "Paella, flamenco, l'Alhambra", "ar": "الباييلا، الفلامنكو، قصر الحمراء", "fr": "Paella, flamenco, l'Alhambra" }
+    },
+    {
+      "id": "EGY", "iso2": "EG", "region": "mediterranean", "level": 2, "boss": true,
+      "name": { "en": "Egypt", "it": "Egitto", "ar": "مصر", "fr": "Égypte" },
+      "capital": { "en": "Cairo", "it": "Il Cairo", "ar": "القاهرة", "fr": "Le Caire" },
+      "requires": ["ESP"], "lat": 26.8, "lon": 30.8, "tz": "Africa/Cairo",
+      "minigame": "senet", "accent": ["#CE1126", "#C09300"],
+      "biome": "desert", "terrain": { "file": "EGY", "scale": 0.006 }, "setting": "temple",
+      "strength": { "infantry": 1.2, "armor": 1.2, "air": 1.0, "navy": 0.8 },
+      "enemyPower": 1700,
+      "localWord": { "word": "Ahlan", "meaning": { "en": "Welcome", "it": "Benvenuto", "ar": "أهلا", "fr": "Bienvenue" } },
+      "fact": { "en": "Pyramids, the Nile, koshari", "it": "Piramidi, il Nilo, koshari", "ar": "الأهرامات، النيل، الكشري", "fr": "Pyramides, le Nil, koshari" }
+    },
+    {
+      "id": "JPN", "iso2": "JP", "region": "far_east", "level": 3, "boss": true,
+      "name": { "en": "Japan", "it": "Giappone", "ar": "اليابان", "fr": "Japon" },
+      "capital": { "en": "Tokyo", "it": "Tokyo", "ar": "طوكيو", "fr": "Tokyo" },
+      "requires": ["EGY"], "lat": 36.2, "lon": 138.3, "tz": "Asia/Tokyo",
+      "minigame": "shogi", "accent": ["#BC002D", "#FFFFFF"],
+      "biome": "volcanic", "terrain": { "file": "JPN", "scale": 0.0014 }, "setting": "shrine",
+      "strength": { "infantry": 1.1, "armor": 0.9, "air": 1.3, "navy": 1.4 },
+      "enemyPower": 2000,
+      "localWord": { "word": "Konnichiwa", "meaning": { "en": "Hello", "it": "Ciao", "ar": "مرحبا", "fr": "Bonjour" } },
+      "fact": { "en": "Sushi, cherry blossoms, bullet trains", "it": "Sushi, ciliegi in fiore, treni proiettile", "ar": "السوشي، أزهار الكرز، القطارات السريعة", "fr": "Sushis, cerisiers en fleurs, trains à grande vitesse" }
+    },
+    {
+      "id": "RUS", "iso2": "RU", "region": "eurasia", "level": 3, "boss": true,
+      "name": { "en": "Russia", "it": "Russia", "ar": "روسيا", "fr": "Russie" },
+      "capital": { "en": "Moscow", "it": "Mosca", "ar": "موسكو", "fr": "Moscou" },
+      "requires": ["JPN"], "lat": 58.0, "lon": 50.0, "tz": "Europe/Moscow",
+      "minigame": "blocks", "accent": ["#0039A6", "#D52B1E"],
+      "biome": "steppe", "terrain": { "file": "RUS", "scale": 0.03 }, "setting": "plains",
+      "strength": { "infantry": 1.2, "armor": 1.5, "air": 1.1, "navy": 0.9 },
+      "enemyPower": 2300,
+      "localWord": { "word": "Privet", "meaning": { "en": "Hi", "it": "Ciao", "ar": "أهلا", "fr": "Salut" } },
+      "fact": { "en": "Ballet, borscht, the Trans-Siberian railway", "it": "Balletto, boršč, la Transiberiana", "ar": "الباليه، حساء البورشت، قطار سيبيريا", "fr": "Ballet, bortsch, le Transsibérien" }
+    },
+    {
+      "id": "BRA", "iso2": "BR", "region": "americas", "level": 2, "boss": false,
+      "name": { "en": "Brazil", "it": "Brasile", "ar": "البرازيل", "fr": "Brésil" },
+      "capital": { "en": "Brasília", "it": "Brasilia", "ar": "برازيليا", "fr": "Brasília" },
+      "requires": ["RUS"], "lat": -10.0, "lon": -52.0, "tz": "America/Sao_Paulo",
+      "minigame": "penalty", "accent": ["#009C3B", "#FFDF00"],
+      "biome": "tropical", "terrain": { "file": "BRA", "scale": 0.0035 }, "setting": "jungle",
+      "strength": { "infantry": 1.3, "armor": 0.9, "air": 1.0, "navy": 1.0 },
+      "enemyPower": 1900,
+      "localWord": { "word": "Obrigado", "meaning": { "en": "Thank you", "it": "Grazie", "ar": "شكرا", "fr": "Merci" } },
+      "fact": { "en": "Amazon rainforest, samba, feijoada", "it": "Foresta amazzonica, samba, feijoada", "ar": "غابات الأمازون، السامبا، الفيجوادا", "fr": "Forêt amazonienne, samba, feijoada" }
+    },
+    {
+      "id": "IND", "iso2": "IN", "region": "crossroads", "level": 3, "boss": false,
+      "name": { "en": "India", "it": "India", "ar": "الهند", "fr": "Inde" },
+      "capital": { "en": "New Delhi", "it": "Nuova Delhi", "ar": "نيودلهي", "fr": "New Delhi" },
+      "requires": ["RUS"], "lat": 22.0, "lon": 79.0, "tz": "Asia/Kolkata",
+      "minigame": "memory", "accent": ["#FF9933", "#138808"],
+      "biome": "plateau", "terrain": { "file": "IND", "scale": 0.004 }, "setting": "fortress",
+      "strength": { "infantry": 1.4, "armor": 1.1, "air": 1.1, "navy": 1.0 },
+      "enemyPower": 2200,
+      "localWord": { "word": "Namaste", "meaning": { "en": "Hello", "it": "Ciao", "ar": "مرحبا", "fr": "Bonjour" } },
+      "fact": { "en": "Spices, the Taj Mahal, cricket", "it": "Spezie, il Taj Mahal, il cricket", "ar": "التوابل، تاج محل، الكريكيت", "fr": "Épices, le Taj Mahal, cricket" }
+    },
+    {
+      "id": "MEX", "iso2": "MX", "region": "americas", "level": 2, "boss": false,
+      "name": { "en": "Mexico", "it": "Messico", "ar": "المكسيك", "fr": "Mexique" },
+      "capital": { "en": "Mexico City", "it": "Città del Messico", "ar": "مكسيكو سيتي", "fr": "Mexico" },
+      "requires": ["BRA"], "lat": 23.6, "lon": -102.5, "tz": "America/Mexico_City",
+      "minigame": "loteria", "accent": ["#006847", "#CE1126"],
+      "biome": "volcanic", "terrain": { "file": "MEX", "scale": 0.0012 }, "setting": "pyramid",
+      "strength": { "infantry": 1.2, "armor": 1.0, "air": 0.9, "navy": 1.0 },
+      "enemyPower": 2000,
+      "localWord": { "word": "Gracias", "meaning": { "en": "Thank you", "it": "Grazie", "ar": "شكرا", "fr": "Merci" } },
+      "fact": { "en": "Tacos, Maya pyramids, mariachi", "it": "Tacos, piramidi maya, mariachi", "ar": "التاكو، أهرامات المايا، موسيقى المارياتشي", "fr": "Tacos, pyramides mayas, mariachi" }
+    },
+    {
+      "id": "ARG", "iso2": "AR", "region": "americas", "level": 3, "boss": true,
+      "name": { "en": "Argentina", "it": "Argentina", "ar": "الأرجنتين", "fr": "Argentine" },
+      "capital": { "en": "Buenos Aires", "it": "Buenos Aires", "ar": "بوينس آيرس", "fr": "Buenos Aires" },
+      "requires": ["BRA"], "lat": -35.0, "lon": -65.0, "tz": "America/Argentina/Buenos_Aires",
+      "minigame": "sapo", "accent": ["#74ACDF", "#F6B40E"],
+      "biome": "andes", "terrain": { "file": "ARG", "scale": 0.0009 }, "setting": "mountain",
+      "strength": { "infantry": 1.2, "armor": 1.1, "air": 1.1, "navy": 1.2 },
+      "enemyPower": 2400,
+      "localWord": { "word": "Che", "meaning": { "en": "Hey, friend", "it": "Ehi, amico", "ar": "يا صديقي", "fr": "Salut, l'ami" } },
+      "fact": { "en": "Tango, the Andes, asado", "it": "Tango, le Ande, asado", "ar": "التانغو، جبال الأنديز، الأسادو", "fr": "Tango, les Andes, asado" }
+    },
+    {
+      "id": "MAR", "iso2": "MA", "region": "crossroads", "level": 2, "boss": true,
+      "name": { "en": "Morocco", "it": "Marocco", "ar": "المغرب", "fr": "Maroc" },
+      "capital": { "en": "Rabat", "it": "Rabat", "ar": "الرباط", "fr": "Rabat" },
+      "requires": ["IND"], "lat": 32.0, "lon": -6.5, "tz": "Africa/Casablanca",
+      "minigame": "mancala", "accent": ["#C1272D", "#006233"],
+      "biome": "atlas", "terrain": { "file": "MAR", "scale": 0.0012 }, "setting": "kasbah",
+      "strength": { "infantry": 1.2, "armor": 1.0, "air": 1.0, "navy": 1.1 },
+      "enemyPower": 2100,
+      "localWord": { "word": "Marhaba", "meaning": { "en": "Welcome", "it": "Benvenuto", "ar": "مرحبا", "fr": "Bienvenue" } },
+      "fact": { "en": "Tagine, the Atlas mountains, zellige tiles", "it": "Tajine, i monti dell'Atlante, piastrelle zellige", "ar": "الطاجين، جبال الأطلس، الزليج", "fr": "Tajine, l'Atlas, zelliges" }
+    }
+  ]
+}

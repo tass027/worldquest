@@ -1,0 +1,102 @@
+{
+  "_doc": "Warfront battle rules. Every number used by game/warfront/* lives here; see docs/battle-rules.md for the formulas. Multipliers: 1 = neutral.",
+  "units": {
+    "infantry":   { "atk": 10, "def": 10, "speed": 3, "range": 1, "cost": 20, "unlock": 1 },
+    "sniper":     { "atk": 16, "def": 6,  "speed": 2, "range": 3, "cost": 35, "unlock": 1 },
+    "heavy":      { "atk": 14, "def": 16, "speed": 1, "range": 1, "cost": 45, "unlock": 1 },
+    "tank":       { "atk": 26, "def": 24, "speed": 2, "range": 2, "cost": 90, "unlock": 1 },
+    "artillery":  { "atk": 22, "def": 8,  "speed": 1, "range": 3, "cost": 70, "unlock": 1 },
+    "helicopter": { "atk": 20, "def": 12, "speed": 4, "range": 2, "cost": 110, "unlock": 1 }
+  },
+  "advantage": {
+    "infantry":   { "infantry": 1.0, "sniper": 1.1, "heavy": 0.8, "tank": 0.5, "artillery": 1.3, "helicopter": 0.4 },
+    "sniper":     { "infantry": 1.4, "sniper": 1.0, "heavy": 1.1, "tank": 0.3, "artillery": 1.2, "helicopter": 0.5 },
+    "heavy":      { "infantry": 1.3, "sniper": 1.0, "heavy": 1.0, "tank": 1.2, "artillery": 1.1, "helicopter": 1.2 },
+    "tank":       { "infantry": 1.4, "sniper": 1.2, "heavy": 1.0, "tank": 1.0, "artillery": 1.3, "helicopter": 0.4 },
+    "artillery":  { "infantry": 1.3, "sniper": 1.0, "heavy": 1.3, "tank": 1.1, "artillery": 1.0, "helicopter": 0.2 },
+    "helicopter": { "infantry": 1.2, "sniper": 1.2, "heavy": 0.9, "tank": 1.5, "artillery": 1.4, "helicopter": 1.0 }
+  },
+  "terrain": {
+    "open":     { "defense": 0.0,  "atk": { "tank": 1.25, "artillery": 1.1, "infantry": 0.9 } },
+    "urban":    { "defense": 0.2,  "atk": { "tank": 0.8, "infantry": 1.15, "sniper": 1.2 } },
+    "mountain": { "defense": 0.15, "atk": { "tank": 0.75, "helicopter": 1.15, "sniper": 1.15 } },
+    "desert":   { "defense": 0.0,  "atk": { "tank": 1.2, "helicopter": 1.05, "infantry": 0.9 } },
+    "forest":   { "defense": 0.1,  "atk": { "infantry": 1.2, "tank": 0.8, "helicopter": 0.85 } },
+    "coast":    { "defense": 0.05, "atk": { "artillery": 1.2, "helicopter": 1.1 } }
+  },
+  "weather": {
+    "clear":     {},
+    "rain":      { "tank": 0.9, "helicopter": 0.85 },
+    "sandstorm": { "helicopter": 0.6, "sniper": 0.8 },
+    "snow":      { "tank": 0.85, "infantry": 0.9 },
+    "fog":       { "sniper": 0.7, "artillery": 0.85, "helicopter": 0.8 }
+  },
+  "settingTerrain": {
+    "oasis": "desert", "ruins": "urban", "village": "open", "fortress": "urban", "temple": "desert", "shrine": "mountain",
+    "plains": "open", "jungle": "forest", "pyramid": "forest", "mountain": "mountain", "kasbah": "mountain"
+  },
+  "formations": {
+    "defensive": { "atk": 0.85, "def": 1.25, "moraleLoss": 0.8 },
+    "balanced":  { "atk": 1.0,  "def": 1.0,  "moraleLoss": 1.0 },
+    "offensive": { "atk": 1.25, "def": 0.85, "moraleLoss": 1.15 }
+  },
+  "weapons": {
+    "rifle":    { "unlock": 1, "atk": { "infantry": 1.15 } },
+    "marksman": { "unlock": 2, "atk": { "sniper": 1.25 } },
+    "sidearm":  { "unlock": 3, "def": { "infantry": 1.1, "heavy": 1.1, "sniper": 1.1 }, "retreatCover": 0.15 },
+    "grenade":  { "unlock": 5, "vsArmor": { "infantry": 1.2, "heavy": 1.2 } }
+  },
+  "abilities": {
+    "air":    { "unlock": 1, "cooldown": 4, "damage": 3500, "prefers": ["tank", "heavy", "artillery"] },
+    "shield": { "unlock": 1, "cooldown": 5, "turns": 2, "reduction": 0.5 },
+    "heal":   { "unlock": 3, "cooldown": 5, "restore": 0.25, "morale": 10 },
+    "bomb":   { "unlock": 6, "cooldown": 6, "damage": 4500, "morale": -10 }
+  },
+  "maxAbilities": 2,
+  "actions": {
+    "attack":  { "cooldown": 0, "fire": 1.0 },
+    "defend":  { "cooldown": 1, "fire": 0.0, "def": 1.5, "morale": 5 },
+    "advance": { "cooldown": 0, "fire": 0.5 },
+    "retreat": { "cooldown": 2, "fire": 0.0, "incoming": 0.6, "morale": 8 }
+  },
+  "combat": {
+    "lethality": 0.06,
+    "variance": 0.1,
+    "startDistance": 3,
+    "maxTurns": 20,
+    "moraleLossPerCasualty": 80,
+    "moraleWinRound": 3,
+    "routThreshold": 0.2,
+    "holdTurns": 4,
+    "holdPowerRatio": 1.0,
+    "streakBonusPerPoint": 0.02,
+    "streakBonusCap": 10,
+    "playerStartMorale": 70,
+    "playerMoralePerStreak": 3,
+    "enemyStartMorale": 80
+  },
+  "army": {
+    "start": { "infantry": 2500, "sniper": 1250, "heavy": 750, "tank": 1250, "artillery": 1000, "helicopter": 500 },
+    "capacityBase": 7000,
+    "capacityPerLevel": 250,
+    "capacityMax": 15000,
+    "recruitStep": 250,
+    "minimumInfantry": 500
+  },
+  "enemy": {
+    "powerPerEnemyPower": 6.5,
+    "familyToUnits": {
+      "infantry": { "infantry": 0.6, "sniper": 0.25, "heavy": 0.15 },
+      "armor": { "tank": 0.7, "heavy": 0.3 },
+      "air": { "helicopter": 1.0 },
+      "navy": { "artillery": 1.0 }
+    },
+    "adaptShare": 0.2
+  },
+  "rewards": {
+    "winGold": 300, "winXp": 120, "winGems": 5, "gemsPerObjective": 3, "flawlessGems": 5, "flawlessLoss": 0.15,
+    "objectiveGold": 50, "loseXp": 30, "loseGems": 1, "levelMult": 0.35, "bossMult": 0.3,
+    "lowLossObjective": 0.3
+  },
+  "power": { "weightDivisor": 20 }
+}

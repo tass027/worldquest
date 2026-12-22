@@ -1,0 +1,1210 @@
+{
+  "common": {
+    "back": "Back",
+    "close": "Close",
+    "next": "Next",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "retry": "Retry",
+    "continue": "Continue",
+    "loading": "Loading…",
+    "practice": "Practice",
+    "play": "Play",
+    "yes": "Yes",
+    "no": "No",
+    "save": "Save",
+    "on": "On",
+    "off": "Off",
+    "true": "True",
+    "false": "False",
+    "or": "or",
+    "reset": "Reset",
+    "error": "Something went wrong. Please try again.",
+    "offline": "Online play is unavailable right now. Your progress is safe on this device."
+  },
+  "home": {
+    "kicker": "The campaign begins",
+    "logo1": "World",
+    "logo2": "Quest",
+    "tagline": "Conquer the real world one country at a time: outsmart its army, master its culture, win its signature game.",
+    "menu": "Main menu",
+    "version": "v1.0 · 13+",
+    "motto": "Conquer the world, one country at a time",
+    "next": "Next: {{test}} · {{country}}",
+    "card_campaign": "Campaign",
+    "card_badge": "Next badge",
+    "daily_left": "{{h}} h {{m}} min left",
+    "daily_done": "Done today",
+    "pick_hero": "Choose {{name}}"
+  },
+  "menu": {
+    "play": "Play campaign",
+    "continue": "Continue campaign",
+    "quick": "Quick battle",
+    "armory": "Armory",
+    "collection": "Collection",
+    "settings": "Settings",
+    "commander": "Commander",
+    "daily": "Daily challenge",
+    "tech": "Technology",
+    "achievements": "Achievements",
+    "leaderboard": "Leaderboard",
+    "duel": "Friend duel",
+    "account": "Account",
+    "campaign": "Campaign map",
+    "review": "Review mode",
+    "practice": "Practice mini-games",
+    "shop": "Shop",
+    "arcade": "Mini-games",
+    "start": "Start the campaign"
+  },
+  "hud": {
+    "conquered": "{{n}} / {{total}} conquered",
+    "gold": "Gold",
+    "rank": "Rank"
+  },
+  "rank": {
+    "0": "Recruit",
+    "1": "Corporal",
+    "2": "Sergeant",
+    "3": "Lieutenant",
+    "4": "Captain",
+    "5": "Major",
+    "6": "Colonel",
+    "7": "General"
+  },
+  "state": {
+    "locked": "Locked",
+    "available": "Available",
+    "conquered": "Conquered"
+  },
+  "region": {
+    "mediterranean": "Mediterranean",
+    "far_east": "Far East",
+    "eurasia": "Eurasia",
+    "americas": "Americas",
+    "crossroads": "Crossroads"
+  },
+  "force": {
+    "land": "Land",
+    "air": "Air",
+    "sea": "Sea"
+  },
+  "unit": {
+    "infantry": {
+      "name": "Infantry",
+      "short": "INF",
+      "desc": "Squad core, flexible"
+    },
+    "armor": {
+      "name": "Armor",
+      "short": "ARM",
+      "desc": "Strong on open ground"
+    },
+    "air": {
+      "name": "Air",
+      "short": "AIR",
+      "desc": "Fast, hits hard, fragile"
+    },
+    "navy": {
+      "name": "Navy",
+      "short": "NAV",
+      "desc": "Controls coasts and seas"
+    }
+  },
+  "weather": {
+    "clear": "Clear",
+    "cloudy": "Cloudy",
+    "rain": "Rain",
+    "fog": "Fog",
+    "snow": "Snow",
+    "storm": "Storm",
+    "sandstorm": "Sandstorm"
+  },
+  "world": {
+    "title": "World map",
+    "subtitle": "Real satellite globe · real borders · local sun position",
+    "subtitle2d": "Real borders · 2D map",
+    "pins": "Country pins",
+    "help": "Drag to rotate · scroll to zoom · click a pin",
+    "help2d": "Drag to pan · pinch or scroll to zoom · tap a pin",
+    "view2d": "2D map",
+    "view3d": "3D globe",
+    "meta": "Level {{level}} · {{region}} · {{time}} local time",
+    "level": "Level {{level}}",
+    "boss": "Region boss",
+    "weather": "{{temp}}°C · {{sky}}",
+    "test_battle": "Battle",
+    "test_quiz": "Quiz",
+    "test_minigame": "Mini-game: {{game}}",
+    "enemy_forces": "Enemy forces",
+    "tip": "Strong in {{strong}}, weak in {{weak}}.",
+    "attack": "Attack {{country}}",
+    "continue_quiz": "Continue: quiz",
+    "continue_minigame": "Continue: mini-game",
+    "continue_null": "View victory",
+    "view_card": "View collection card",
+    "sheet": "Country sheet",
+    "locked_hint": "Conquer {{country}} to clear the fog.",
+    "help_offer": "Tough fight? Your advisor will weaken the enemy and give you a hint on your next try.",
+    "hover_forces": "Enemy power {{power}} · {{time}}",
+    "hover_game": "Mini-game: {{game}}"
+  },
+  "quiz": {
+    "title": "Quiz · {{country}}",
+    "counter": "Question {{n}} of {{total}}",
+    "time": "Time",
+    "lifelines": "Lifelines",
+    "fifty": "50/50",
+    "skip": "Skip",
+    "hint": "Hint",
+    "streak": "Streak",
+    "attack_bonus": "+{{pct}}% attack",
+    "listen": "Listen",
+    "audio_unsupported": "Speech is not available in this browser.",
+    "correct": "Correct! +{{xp}} XP · speed +{{bonus}}",
+    "wrong": "Not quite.",
+    "timeout": "Time's up.",
+    "finish": "See results",
+    "submit_order": "Confirm order",
+    "move_up": "Move up",
+    "move_down": "Move down",
+    "fifty_na": "50/50 can't be used on this question.",
+    "skip_na": "No question left to swap in.",
+    "streak_toast": "Streak ×{{n}} — +{{pct}}% attack in your next battle!",
+    "result": "Quiz result",
+    "score": "{{n}} / {{total}}",
+    "perfect": "Perfect quiz!",
+    "passed": "Well done — test passed.",
+    "failed": "Fewer than 3 correct answers: a gold penalty applies. Review and try again.",
+    "streak_carry": "Your best streak gives +{{pct}}% attack in your next battle.",
+    "hint_removed": "One wrong answer has been removed.",
+    "hint_na": "No hint for this question."
+  },
+  "reward": {
+    "gold": "Gold",
+    "xp": "XP",
+    "streak": "Streak"
+  },
+  "sheet": {
+    "title": "Country sheet",
+    "capital": "Capital",
+    "region": "Region",
+    "local_time": "Local time",
+    "known_for": "Known for",
+    "minigame": "Signature game",
+    "local_word": "Local word",
+    "start_quiz": "Start the quiz"
+  },
+  "victory": {
+    "kicker": "Territory secured",
+    "summary": "Battle won · Quiz {{quiz}}/5 · {{game}} won",
+    "cards": "Cards",
+    "ally": "Allied unit",
+    "unlocked_outfit": "New outfit and face paint from {{country}} unlocked in the Commander creator.",
+    "continue_to": "Continue to {{country}}",
+    "back_map": "Back to the map",
+    "replay": "Replay the quiz for a perfect score",
+    "conquered": "Country conquered!",
+    "hero_next": "{{hero}} is level {{n}}. Next outfit ({{outfit}}) at level {{level}}.",
+    "hero_level": "{{hero}} is level {{n}}. Every outfit is unlocked."
+  },
+  "collection": {
+    "title": "Collection",
+    "count": "{{n}} / {{total}} cards",
+    "number": "#{{n}}",
+    "locked_card": "Locked card",
+    "earn": "Conquer {{country}} to earn this card."
+  },
+  "minigame": {
+    "title": "{{game}} — {{country}}",
+    "rules": "Rules",
+    "won": "You won!",
+    "lost": "Not this time",
+    "won_text": "The mini-game is won.",
+    "lost_text": "Practice a little, then try again — the country stays available.",
+    "practice_first": "Practice mode",
+    "coming_soon": "This mini-game is being prepared.",
+    "chkoba": {
+      "name": "Chkobba",
+      "goal": "Score more points than your opponent in one round.",
+      "rules": "Play a card to capture a table card of the same value, or several cards that add up to it (a matching single card must be taken first). Clearing the table is a chkobba (+1). At the end: most cards +1, most coins +1, the 7 of coins (haya) +1, most sevens (bermila) +1."
+    },
+    "scopa": {
+      "name": "Scopa",
+      "goal": "Score more points than your opponent in one round.",
+      "rules": "Capture table cards of equal value, or a set adding up to your card (single matches first). Sweeping the table is a scopa (+1). At the end: most cards, most coins, the settebello (7 of coins) and the primiera each give +1."
+    },
+    "blocks": {
+      "name": "Blocks",
+      "goal": "Clear lines to secure the territory.",
+      "rules": "Falling shapes stack up. Move and rotate them to complete full rows, which clear. Clear the target number of lines before the stack reaches the top. Arrow keys / swipe; up or tap to rotate; space or swipe down to drop.",
+      "status": "Lines {{n}}/{{target}} · {{score}} pts",
+      "next": "NEXT"
+    },
+    "petanque": {
+      "name": "Pétanque",
+      "goal": "Finish closer to the jack than your rival.",
+      "rules": "Each side throws three boules. Set the angle and power, then throw. After all boules, every boule of yours closer to the jack than the rival's best scores a point. Win the end to win.",
+      "status": "Boules: you {{me}} · rival {{rival}}",
+      "hint": "Move to aim, hold to charge power, release to throw.",
+      "tie": "Dead heat: the end is replayed.",
+      "result": "End won with {{pts}} point(s).",
+      "you": "Your best: {{d}} cm",
+      "rival": "Rival best: {{d}} cm"
+    },
+    "shogi": {
+      "name": "Shogi",
+      "goal": "Checkmate the opposing king.",
+      "rules": "Japanese chess on a 9×9 board. Captured pieces change sides and can be dropped back on any empty square. Pieces that reach the far three ranks may promote. Pawns can't be dropped on a file with your own unpromoted pawn or to give immediate checkmate.",
+      "letters": "Piece names",
+      "check": "Check!",
+      "promote_q": "Promote this piece?",
+      "keep": "Keep",
+      "promote": "Promote",
+      "draw": "Too long: the game restarts.",
+      "p": {
+        "K": "K",
+        "R": "R",
+        "B": "B",
+        "G": "G",
+        "S": "S",
+        "N": "N",
+        "L": "L",
+        "P": "P",
+        "+R": "+R",
+        "+B": "+B",
+        "+S": "+S",
+        "+N": "+N",
+        "+L": "+L",
+        "+P": "+P"
+      },
+      "info_hint": "Point at a piece to see how it moves.",
+      "piece": {
+        "K": {
+          "name": "King",
+          "moves": "One step in any direction. Protect it: if it is checkmated, the game is lost."
+        },
+        "R": {
+          "name": "Rook",
+          "moves": "Any number of squares straight: forward, back or sideways."
+        },
+        "B": {
+          "name": "Bishop",
+          "moves": "Any number of squares diagonally."
+        },
+        "G": {
+          "name": "Gold general",
+          "moves": "One step straight or diagonally forward. Never diagonally back."
+        },
+        "S": {
+          "name": "Silver general",
+          "moves": "One step diagonally, or straight forward."
+        },
+        "N": {
+          "name": "Knight",
+          "moves": "Jumps two forward and one to the side. Only forward."
+        },
+        "L": {
+          "name": "Lance",
+          "moves": "Any number of squares straight forward."
+        },
+        "P": {
+          "name": "Pawn",
+          "moves": "One step straight forward."
+        },
+        "+R": {
+          "name": "Dragon king",
+          "moves": "Like a rook, plus one step diagonally."
+        },
+        "+B": {
+          "name": "Dragon horse",
+          "moves": "Like a bishop, plus one step straight."
+        },
+        "+G": {
+          "name": "Promoted piece",
+          "moves": "Moves like a gold general."
+        }
+      }
+    },
+    "senet": {
+      "name": "Senet",
+      "goal": "Bear all your pieces off the board first.",
+      "rules": "Throw four sticks (1–5 moves). Move one piece along the S-shaped track of 30 squares. Landing on a lone enemy piece swaps places; two pieces in a row protect each other. Square 27 sends you back to 15. Bear off from the last squares.",
+      "throw": "Throw the sticks",
+      "square": "Square {{n}}",
+      "borne": "Borne off: you {{me}} · rival {{rival}}"
+    },
+    "dominoes": {
+      "name": "Dominoes",
+      "goal": "Play all your tiles before your opponent.",
+      "rules": "Match one end of the line with a tile showing the same number. If you can't play, draw from the boneyard. First to empty their hand wins; if blocked, the lowest pip total wins.",
+      "boneyard": "Boneyard: {{n}}",
+      "left": "Play on the left end",
+      "right": "Play on the right end",
+      "tile": "Tile {{a}}–{{b}}",
+      "draw": "Draw a tile",
+      "pass": "Pass",
+      "tie": "Blocked with equal points: new hand.",
+      "blocked": "Blocked game. Your pips: {{n}}"
+    },
+    "penalty": {
+      "name": "Penalty shootout",
+      "goal": "Score more goals than the rival in five kicks each.",
+      "rules": "Shooting: aim with the marker and release on the power bar. Saving: pick a direction to dive. Five kicks each, then sudden death.",
+      "score": "You {{me}} – {{rival}} Rival",
+      "aim": "Tap to fix your aim.",
+      "power": "Tap to fix the power.",
+      "dive": "Tap where you will dive.",
+      "res": {
+        "save": "Saved",
+        "miss": "Missed",
+        "goal": "Goal!"
+      }
+    },
+    "memory": {
+      "name": "Pairs",
+      "goal": "Find all pairs before the moves run out.",
+      "rules": "Flip two cards per move. Matching pictures stay face up. Clear the board within the move limit.",
+      "card": "Card {{n}}",
+      "status": "Pairs {{found}}/{{pairs}} · moves {{moves}}/{{max}}"
+    },
+    "ctl": {
+      "left": "Move left",
+      "rotate": "Rotate",
+      "right": "Move right",
+      "drop": "Drop"
+    },
+    "mancala": {
+      "name": "Mancala",
+      "goal": "Gather more seeds in your store than your opponent.",
+      "rules": "Tap one of your pits (bottom row) to sow its seeds one by one anticlockwise. Last seed in your store: play again. Last seed in an empty pit of yours: capture it with the seeds opposite. When one side is empty, each player keeps the seeds on their side.",
+      "pit": "Pit with {{n}} seeds",
+      "final": "Final: you {{me}} · rival {{rival}}"
+    },
+    "loteria": {
+      "name": "Flag lottery",
+      "goal": "Complete a row, column or diagonal before your opponent.",
+      "rules": "The caller shows one flag at a time. Tap that flag on your board before the next call, or the chance is gone. The first complete line wins (you win a tie).",
+      "ready": "Get ready…",
+      "status": "Call {{n}} / {{total}}"
+    },
+    "sapo": {
+      "name": "Frog toss",
+      "goal": "Reach the target score before your tokens run out.",
+      "rules": "Tap once to fix the aim while the marker sweeps, tap again to fix the power. The frog’s mouth scores 50, the holes 25, 15 or 10, the table 5.",
+      "aim": "Tap to fix the aim",
+      "power": "Tap to fix the power",
+      "status": "{{score}} / {{target}} pts · token {{n}}/{{max}}"
+    },
+    "interrupted": "The game was interrupted by a page reload: it counts as a defeat.",
+    "gold_lost": "−{{n}} gold lost",
+    "gold_won": "+{{n}} gold"
+  },
+  "cards": {
+    "capture": "Capture",
+    "card": "{{rank}} of {{suit}}",
+    "deck": "Deck: {{n}}",
+    "piles": "Captured — you {{me}} · rival {{rival}}",
+    "sweeps_chkoba": "Chkobba — you {{me}} · rival {{rival}}",
+    "sweeps_scopa": "Scope — you {{me}} · rival {{rival}}",
+    "sweep_chkoba": "Chkobba!",
+    "sweep_scopa": "Scopa!",
+    "your_turn": "Your turn",
+    "ai_turn": "Rival is thinking…",
+    "opponent": "Rival",
+    "you": "You",
+    "total": "Total",
+    "won": "Round won!",
+    "lost": "Round lost",
+    "tie": "Tie — play again",
+    "replay": "Play another round",
+    "suit": {
+      "coins": "coins",
+      "cups": "cups",
+      "swords": "swords",
+      "clubs": "clubs"
+    },
+    "score": {
+      "cards": "Most cards",
+      "coins": "Most coins",
+      "haya": "7 of coins (haya)",
+      "settebello": "Settebello",
+      "bermila": "Most sevens (bermila)",
+      "primiera": "Primiera",
+      "sweeps": "Sweeps"
+    },
+    "round_over": "Round over"
+  },
+  "tutorial": {
+    "step": "Step {{n}} of {{total}}",
+    "skip": "Skip",
+    "start": "Start the campaign",
+    "title0": "Your campaign",
+    "body0": "Conquer countries one by one. Each country has three tests: a battle, a quiz and its signature mini-game.",
+    "title1": "The fog",
+    "body1": "Countries in fog are locked. Conquering a country clears the fog over the next ones — first a path, then branching routes.",
+    "title2": "Prepare well",
+    "body2": "Build your force in the Armory. Every enemy has strengths and weaknesses — your advisor will tell you which.",
+    "title3": "Learn as you go",
+    "body3": "Quiz streaks boost your attack. Each conquest adds a collection card with a local word to learn."
+  },
+  "advisor": {
+    "name": "Field Advisor",
+    "select_available": "{{country}} is within reach, Commander. Prepare the force and we move.",
+    "select_locked": "{{country}} is still behind the fog. Secure the previous country first.",
+    "armory_tip": "Intelligence on {{country}}: their {{weak}} is weak. Build accordingly.",
+    "battle_start": "Dusk over {{country}}, conditions: {{weather}}. Hold the line, Commander.",
+    "battle_boss": "{{country}} commands the region. Expect three waves.",
+    "hint_offer": "Three attempts already. I've arranged support: the enemy will be weaker next time, and the quiz has a hint ready.",
+    "victory": "{{country}} is secured. The road ahead is open.",
+    "victory_branch": "{{country}} is secured — and two roads open. Choose your next front."
+  },
+  "settings": {
+    "language": "Language",
+    "title": "Settings",
+    "graphics": "Graphics",
+    "quality": "Quality",
+    "quality_hint": "Auto picks the best level for this device.",
+    "auto_detected": "Auto ({{tier}})",
+    "auto": "Auto",
+    "q_low": "Low",
+    "q_medium": "Medium",
+    "q_high": "High",
+    "map": "World map",
+    "map_hint": "The 2D map is lighter and is the default on phones.",
+    "map_3d": "3D globe",
+    "map_2d": "2D map",
+    "data_saver": "Data saver",
+    "data_saver_hint": "Smaller textures and no live weather.",
+    "audio": "Audio",
+    "music": "Music",
+    "sfx": "Sound effects",
+    "voice": "Voice",
+    "voice_hint": "The advisor and audio questions speak aloud.",
+    "subtitles": "Subtitles",
+    "accessibility": "Accessibility",
+    "text_size": "Text size",
+    "high_contrast": "High contrast",
+    "color_blind": "Colour-blind palette",
+    "color_blind_hint": "Replaces red and green with blue and orange.",
+    "reduced_motion": "Reduce motion",
+    "language_hint": "Arabic switches the whole interface to right-to-left.",
+    "data": "Save data",
+    "export": "Export save",
+    "export_hint": "Download your progress as a file.",
+    "reset": "Reset progress",
+    "reset_hint": "Start the campaign again from Tunisia.",
+    "reset_title": "Reset all progress?",
+    "reset_body": "Conquests, gold, cards and achievements will be erased. Settings are kept. This cannot be undone.",
+    "reset_confirm": "Erase progress",
+    "reset_done": "Progress reset."
+  },
+  "tech": {
+    "title": "Technology",
+    "subtitle": "Permanent upgrades for your army",
+    "research": "Research",
+    "researched": "{{name}} researched (level {{level}}).",
+    "maxed": "Fully researched",
+    "requires": "Requires {{name}}",
+    "level": "Level {{n}} of {{max}}",
+    "branch": {
+      "weapons": "Weapons",
+      "army": "Army",
+      "support": "Support"
+    },
+    "node": {
+      "rifles": "Precision rifles",
+      "optics": "Field optics",
+      "munitions": "Heavy munitions",
+      "plating": "Composite plating",
+      "avionics": "Avionics",
+      "naval": "Naval engineering",
+      "logistics": "Logistics",
+      "medicine": "Field medicine",
+      "command": "Command school"
+    },
+    "effect": {
+      "atk_infantry": "+{{pct}}% infantry attack",
+      "atk_armor": "+{{pct}}% armour attack",
+      "atk_air": "+{{pct}}% air attack",
+      "atk_navy": "+{{pct}}% navy attack",
+      "def_all": "+{{pct}}% defence",
+      "supplies": "+{{pct}}% starting supplies",
+      "morale": "+{{pct}}% starting morale",
+      "spy": "+{{pct}}% sabotage chance",
+      "hero": "+{{pct}}% hero power charge",
+      "heal": "+{{pct}}% medkit healing"
+    }
+  },
+  "achievements": {
+    "title": "Achievements",
+    "count": "{{n}} of {{total}} badges",
+    "missions": "Missions",
+    "badges": "Badges",
+    "unlocked": "Unlocked",
+    "completed": "Completed",
+    "earned": "Badge earned: {{name}} (+{{gold}} gold)",
+    "mission_done": "Mission complete: {{name}} (+{{gold}} gold)",
+    "list": {
+      "first_conquest": {
+        "name": "First flag",
+        "desc": "Conquer your first country."
+      },
+      "perfect_quiz": {
+        "name": "Flawless mind",
+        "desc": "Answer every question of a quiz correctly."
+      },
+      "scholar": {
+        "name": "Scholar",
+        "desc": "Give 40 correct answers."
+      },
+      "no_losses": {
+        "name": "Iron discipline",
+        "desc": "Conquer a country without losing a unit."
+      },
+      "streak_5": {
+        "name": "On a roll",
+        "desc": "Reach a streak of 5 correct answers."
+      },
+      "mediterranean": {
+        "name": "Master of the sea between lands",
+        "desc": "Conquer the whole Mediterranean region."
+      },
+      "collector": {
+        "name": "Collector",
+        "desc": "Collect 6 country cards."
+      },
+      "games_master": {
+        "name": "Games master",
+        "desc": "Win 8 mini-games."
+      },
+      "daily_3": {
+        "name": "Every day",
+        "desc": "Complete the daily challenge 3 days in a row."
+      },
+      "engineer": {
+        "name": "Engineer",
+        "desc": "Research 5 technology levels."
+      },
+      "around_the_world": {
+        "name": "Around the world",
+        "desc": "Conquer every country."
+      },
+      "secret_comeback": {
+        "name": "Never give up",
+        "desc": "Win a mini-game after losing it at least twice in a row."
+      },
+      "secret_recruiter": {
+        "name": "Early recruiter",
+        "desc": "Recruit a hero early with gems."
+      },
+      "secret_arcade": {
+        "name": "Regular player",
+        "desc": "Play 5 games in the mini-games hall."
+      },
+      "secret_veteran": {
+        "name": "Veteran commander",
+        "desc": "Win 10 battles."
+      }
+    },
+    "mission": {
+      "europe_flawless": "Secure 3 European countries without losing a unit",
+      "perfect_quizzes": "Get 3 perfect quizzes",
+      "win_minigames": "Win 5 mini-games",
+      "answer_50": "Answer 50 questions"
+    },
+    "hall": "Hall of Honour",
+    "weekly": "This week's challenges",
+    "weekly_note": "New challenges every Monday. Gems are paid as soon as a goal is met.",
+    "hidden_name": "Secret badge",
+    "hidden_desc": "Keep playing to discover how to earn this badge.",
+    "week": {
+      "battles": "Win {{n}} battles",
+      "answers": "Give {{n}} correct quiz answers",
+      "minigames": "Win {{n}} country mini-games",
+      "perfect": "Finish {{n}} quiz without a mistake",
+      "practice": "Play {{n}} games in the mini-games hall",
+      "research": "Complete {{n}} research upgrades"
+    }
+  },
+  "daily": {
+    "title": "Daily challenge",
+    "heading": "Today's challenge",
+    "body": "Five questions from around the world, the same for every commander today. Featured country: {{country}}.",
+    "per_correct": "per correct answer",
+    "perfect_bonus": "perfect bonus",
+    "streak": "day streak",
+    "start": "Start the challenge",
+    "replay": "Play again (practice)",
+    "done": "Completed today with {{score}} points."
+  },
+  "review": {
+    "title": "Review mode",
+    "count": "{{n}} questions to review",
+    "intro": "These are questions you missed. Answer them correctly to clear them from the list.",
+    "start": "Review {{n}} questions",
+    "empty_title": "Nothing to review",
+    "empty": "You have no missed questions. Well done, commander."
+  },
+  "campaign": {
+    "title": "Campaign map",
+    "north": "N",
+    "progress": "{{n}} of {{total}} conquered",
+    "globe": "Open the globe"
+  },
+  "account": {
+    "title": "Account",
+    "login": "Sign in",
+    "register": "Create account",
+    "why": "An account is optional. It syncs your campaign between devices and puts you on the leaderboard.",
+    "username": "Commander name (public)",
+    "password": "Password (8+ characters)",
+    "email_optional": "Email (optional, never shown)",
+    "consent": "I accept the privacy notice and agree that my commander name and score appear on the public leaderboard.",
+    "privacy": "We store only your name, optional email, save data and scores. You can export or delete everything at any time from this page.",
+    "signed_in": "Signed in as {{name}}",
+    "sync_on": "Cloud save is on: progress syncs automatically.",
+    "export": "Download my data",
+    "logout": "Sign out",
+    "logged_out": "Signed out.",
+    "delete": "Delete account",
+    "delete_title": "Delete your account?",
+    "delete_body": "Your cloud save, scores and duel history will be erased from the server. Your local game on this device stays.",
+    "delete_confirm": "Delete forever",
+    "deleted": "Account deleted.",
+    "welcome": "Welcome, {{name}}.",
+    "err_credentials": "Wrong name or password.",
+    "err_throttled": "Too many attempts. Try again later.",
+    "err_taken": "This name is already taken.",
+    "err_consent": "Please accept the privacy notice to create an account.",
+    "err_password": "Choose a stronger password (8+ characters, not too common).",
+    "err_generic": "Something went wrong. Please try again."
+  },
+  "leaderboard": {
+    "title": "Leaderboard",
+    "season": "Season {{n}}",
+    "commander": "Commander",
+    "conquered": "Conquered",
+    "score": "Score",
+    "offline": "The rankings can't be reached right now. Keep conquering: your score will appear here once you're back online.",
+    "empty": "No commanders yet this season. Be the first!",
+    "join": "Sign in to appear on the leaderboard.",
+    "play": "Keep playing"
+  },
+  "duel": {
+    "title": "Friend duel",
+    "need_account": "Duels need an account so the server can referee them.",
+    "create": "Create a duel",
+    "create_hint": "Pick the country your quiz duel will be about.",
+    "create_btn": "Create and get a code",
+    "join": "Join a friend",
+    "join_btn": "Join",
+    "code": "Duel code",
+    "room": "Duel {{code}}",
+    "share": "Share this code with your friend: {{code}}",
+    "joining": "Joining…",
+    "waiting": "Waiting for your opponent…",
+    "starting": "Both commanders are here. Get ready!",
+    "not_found": "Duel not found or already full.",
+    "you_win": "You win the duel!",
+    "they_win": "{{name}} wins the duel",
+    "draw": "It's a draw",
+    "again": "New duel",
+    "offline": "Duels need an internet connection to the game server, and it can't be reached right now. Try again in a moment, or keep playing solo.",
+    "lost": "The connection to your opponent was lost."
+  },
+  "ds": {
+    "title": "WorldQuest",
+    "tagline": "Conquer · Learn · Explore",
+    "empire": {
+      "player": "Your Empire",
+      "enemy": "Enemy Empire"
+    },
+    "vs": "Versus",
+    "gold": "Gold",
+    "gems": "Gems",
+    "level": "Lvl. {{n}}",
+    "level_label": "Level",
+    "objectives": "Objectives",
+    "prev": "Previous",
+    "next": "Next",
+    "nav": {
+      "home": "Home",
+      "map": "Map",
+      "achievements": "Achievements",
+      "settings": "Settings",
+      "language": "Language"
+    }
+  },
+  "wf": {
+    "unit": {
+      "infantry": "Infantry",
+      "sniper": "Snipers",
+      "heavy": "Heavy",
+      "tank": "Tanks",
+      "artillery": "Artillery",
+      "helicopter": "Helicopters"
+    },
+    "pb": {
+      "army": "Your Army",
+      "total": "Total Units",
+      "total_value": "{{n}} / {{cap}}",
+      "less": "Fewer {{unit}}",
+      "more": "More {{unit}}",
+      "owned": "Owned {{n}}",
+      "recruit": "+{{n}} · {{gold}}",
+      "no_gold": "Not enough gold.",
+      "recruited": "{{n}} {{unit}} recruited.",
+      "loadout": "Loadout & Powers",
+      "weapons": "Weapons",
+      "abilities": "Abilities (choose {{n}})",
+      "formation": "Formation",
+      "info": "Battle Info",
+      "terrain": "Terrain: {{name}}",
+      "bonus": "Bonus: +{{pct}}% Defense",
+      "weather": "Weather: {{name}}",
+      "enemy_power": "Enemy Power",
+      "your_power": "Your Power",
+      "start": "Start Battle",
+      "target": "Target",
+      "vs_label": "Your Empire versus Enemy Empire"
+    },
+    "weapon": {
+      "rifle": {
+        "name": "Assault rifle",
+        "desc": "Infantry attack +15%"
+      },
+      "marksman": {
+        "name": "Marksman rifle",
+        "desc": "Sniper attack +25%"
+      },
+      "sidearm": {
+        "name": "Sidearm",
+        "desc": "Foot units defense +10%, safer retreats"
+      },
+      "grenade": {
+        "name": "Grenades",
+        "desc": "Infantry and heavy +20% against armour"
+      }
+    },
+    "ability": {
+      "air": {
+        "name": "Air Support",
+        "desc": "Strike that favours tanks, heavy units and artillery. Cooldown 4."
+      },
+      "shield": {
+        "name": "Shield",
+        "desc": "Halves your losses for 2 rounds. Cooldown 5."
+      },
+      "heal": {
+        "name": "Healing",
+        "desc": "25% of fallen foot units return to duty, +10 morale. Cooldown 5."
+      },
+      "bomb": {
+        "name": "Bombardment",
+        "desc": "Strike on the whole enemy army, −10 enemy morale. Cooldown 6."
+      }
+    },
+    "formation": {
+      "defensive": {
+        "name": "Defensive",
+        "desc": "Attack −15%, defense +25%, steadier morale"
+      },
+      "balanced": {
+        "name": "Balanced",
+        "desc": "No modifiers"
+      },
+      "offensive": {
+        "name": "Offensive",
+        "desc": "Attack +25%, defense −15%, morale drops faster"
+      }
+    },
+    "terrain": {
+      "open": "Open ground",
+      "urban": "Urban",
+      "mountain": "Mountain",
+      "desert": "Desert",
+      "forest": "Forest",
+      "coast": "Coast"
+    },
+    "weather": {
+      "clear": "Clear",
+      "rain": "Rain",
+      "sandstorm": "Sandstorm",
+      "snow": "Snow",
+      "fog": "Fog"
+    },
+    "b": {
+      "empire_player": "Your Empire",
+      "empire_enemy": "Enemy Empire",
+      "obj_defeat": "Defeat the enemy army",
+      "obj_hold": "Hold the strategic point ({{n}}/{{max}})",
+      "obj_losses": "Bonus: keep losses under {{pct}}%",
+      "morale": "Morale",
+      "terrain_bonus": "Terrain Bonus",
+      "turn": "Turn {{n}} / {{max}}",
+      "range_1": "Close range",
+      "range_2": "Mid range",
+      "range_3": "Long range",
+      "minimap": "Battlefield minimap: blue markers are your units, red markers the enemy",
+      "withdraw_title": "Withdraw from battle?",
+      "withdraw_text": "Your army is at long range. Retreating now ends the battle as a defeat, but saves your remaining units.",
+      "withdraw_confirm": "Withdraw"
+    },
+    "action": {
+      "attack": "Attack",
+      "defend": "Defend",
+      "advance": "Advance",
+      "retreat": "Retreat"
+    },
+    "action_desc": {
+      "attack": "Units in range fire at full strength (key 1)",
+      "defend": "Defense ×1.5 this round, +5 morale; not twice in a row (key 2)",
+      "advance": "Close the distance, then fire at half strength (key 3)",
+      "retreat": "Fall back, losses ×0.6, +8 morale; at long range you withdraw (key 4)"
+    },
+    "log": {
+      "start": "Battle for {{country}} — {{terrain}}, {{weather}}. Choose your first order.",
+      "fire_player": "Your army opens fire: −{{n}} enemy units",
+      "fire_enemy": "Enemy fire: −{{n}} of your units",
+      "ability_player": "{{name}}! −{{n}}",
+      "ability_enemy": "Enemy {{name}}! −{{n}}",
+      "advance_player": "Your army advances.",
+      "advance_enemy": "The enemy advances.",
+      "retreat_player": "Your army falls back.",
+      "retreat_enemy": "The enemy falls back.",
+      "defend_player": "Your army digs in.",
+      "defend_enemy": "The enemy digs in.",
+      "hold": "Strategic point held: {{n}}/{{max}}",
+      "decisive_player": "Decisive hit!",
+      "decisive_enemy": "The enemy lands a heavy blow!",
+      "objective_defeat": "Objective complete: enemy army defeated!",
+      "objective_hold": "Objective complete: strategic point secured!"
+    },
+    "end": {
+      "win": "Victory",
+      "lose": "Defeat",
+      "withdrawn": "Withdrawn",
+      "win_text": "{{country}} is yours. Units lost: {{n}}.",
+      "lose_text": "The army of {{country}} held. Units lost: {{n}}. Adjust your army and try again.",
+      "obj_defeat": "Defeat the enemy army",
+      "obj_hold": "Hold the strategic point",
+      "obj_losses": "Keep losses low",
+      "xp": "Experience",
+      "card": "New card: {{country}}",
+      "retry": "Back to preparation",
+      "next": "Continue to the quiz",
+      "stars": "{{n}} of 3 stars",
+      "rematch": "Another quick battle",
+      "win_more": "Battle won! {{count}} more challenge(s) to conquer {{country}}. Units lost: {{n}}.",
+      "win_practice": "Battle won. Units lost: {{n}}.",
+      "obj_met": "Done",
+      "obj_missed": "Missed",
+      "next_minigame": "Continue to the mini-game",
+      "next_conquest": "Claim the country"
+    },
+    "tour": {
+      "t0": "Your first battle",
+      "b0": "Each turn you give one order, then the enemy answers. Here is the battlefield in a few steps.",
+      "t1": "Objectives",
+      "b1": "Win by defeating the enemy army or by holding the strategic point for {{n}} turns. Losing less than 30% of your troops earns a bonus star.",
+      "t2": "Your army",
+      "b2": "Each card shows a unit type and its numbers. Some units only reach the enemy at close range.",
+      "t3": "Orders",
+      "b3": "Attack fires with every unit in range. Defend reduces incoming damage. Advance closes the distance. Retreat saves your troops but ends the battle.",
+      "t4": "Abilities",
+      "b4": "Tap an ability, then give an order: it fires with that order. Each ability needs a few turns to recharge.",
+      "t5": "Terrain and morale",
+      "b5": "Terrain gives a defense bonus. Morale rises when you win exchanges; low morale weakens your fire. Good luck, commander!"
+    }
+  },
+  "hs": {
+    "choose": "Choose Your Hero",
+    "customize": "Customize Appearance",
+    "commander": "Commander",
+    "no_name": "Unnamed commander",
+    "conquered": "{{n}} countries conquered",
+    "page": "{{n}} / {{total}}",
+    "unlock": "Conquer {{country}} to unlock",
+    "preview": "{{name}}, full-body preview",
+    "start": "Start Your Journey",
+    "face": "Face",
+    "hair": "Hair",
+    "outfit": "Outfit",
+    "colors": "Colors",
+    "faces": {
+      "calm": "Calm",
+      "bold": "Bold",
+      "smile": "Smile"
+    },
+    "hairs": {
+      "ponytail": "Ponytail",
+      "wavy": "Wavy",
+      "short": "Short",
+      "bob": "Bob",
+      "braid": "Braid",
+      "curly": "Curly",
+      "buzz": "Buzz cut"
+    },
+    "headwear": {
+      "none": "None",
+      "hijab": "Hijab",
+      "turban": "Turban",
+      "hat": "Field hat"
+    },
+    "outfits": {
+      "ranger": "Ranger",
+      "vanguard": "Vanguard",
+      "nomad": "Nomad",
+      "corsair": "Corsair",
+      "tactical": "Tactical",
+      "tunisia": "Tunisian dress uniform",
+      "italy": "Italian dress uniform",
+      "france": "French dress uniform",
+      "spain": "Spanish dress uniform",
+      "egypt": "Egyptian dress uniform",
+      "japan": "Japanese dress uniform",
+      "morocco": "Moroccan dress uniform"
+    },
+    "hero": {
+      "aria": "Aria",
+      "marco": "Marco",
+      "layla": "Layla",
+      "tariq": "Tariq",
+      "elena": "Elena",
+      "nour": "Nour",
+      "yuki": "Yuki",
+      "rafael": "Rafael",
+      "priya": "Priya",
+      "mateo": "Mateo",
+      "sasha": "Sasha",
+      "kenji": "Kenji",
+      "malik": "Malik"
+    },
+    "role": {
+      "aria": "Ranger scout",
+      "marco": "Vanguard captain",
+      "layla": "Field strategist",
+      "tariq": "Desert navigator",
+      "elena": "Sea corsair",
+      "nour": "Sky marshal",
+      "yuki": "Shadow tactician",
+      "rafael": "Jungle commando",
+      "priya": "Signal master",
+      "mateo": "Plains rider",
+      "sasha": "Frost guardian",
+      "kenji": "Blade master",
+      "malik": "Field commando"
+    },
+    "color": {
+      "red": "Crimson",
+      "blue": "Royal blue",
+      "navy": "Navy",
+      "sand": "Sand",
+      "steel": "Steel",
+      "black": "Black",
+      "green": "Forest green",
+      "saffron": "Saffron",
+      "white": "Ivory",
+      "purple": "Royal purple"
+    },
+    "painted_note": "More faces, hair styles and outfits appear here as new paintings are added.",
+    "perk_title": "Battle perk",
+    "perk": {
+      "aria": "Snipers +10% attack",
+      "marco": "Tanks +10% attack",
+      "layla": "Field medic: heal recharges 1 turn faster",
+      "tariq": "Desert-born: +15% defense in sandstorms",
+      "elena": "Helicopters +10% attack",
+      "kenji": "Support fire (air strike) recharges 1 turn faster",
+      "malik": "Heavy infantry +10% attack",
+      "nour": "Inspiring: +10 starting morale",
+      "yuki": "Shadow tactics: +15% defense in fog, +10% in rain",
+      "rafael": "Infantry +10% attack",
+      "priya": "Artillery +10% attack",
+      "mateo": "Bombardment recharges 1 turn faster",
+      "sasha": "Winter-hardened: +15% defense in snow"
+    },
+    "signature": "Signature look",
+    "variant": "Variant {{n}}",
+    "colors_fixed": "This hero's colours are part of the painting.",
+    "name_placeholder": "Your name",
+    "name_label": "Commander name",
+    "xp_label": "Hero experience",
+    "xp_next": "{{xp}} XP to the next level",
+    "level_max": "Maximum level",
+    "outfit_level": "Unlocks at hero level {{n}}"
+  },
+  "cs": {
+    "hub_sub": "Complete all challenges to conquer this country",
+    "battle": "Battle",
+    "battle_desc": "Defeat the enemy garrison",
+    "quiz": "Quiz",
+    "quiz_desc": "Answer 5 questions",
+    "minigame_desc": "A traditional game",
+    "done": "Done",
+    "start": "Start",
+    "locked": "Finish the previous challenge first",
+    "progress": "{{n}} / {{total}}",
+    "score": "Score",
+    "question": "Question {{n}} / {{total}}",
+    "status": "Turn",
+    "time": "Time"
+  },
+  "assist": {
+    "title": "Advisor's help",
+    "on": "Help is on: weaker opponent and an easier goal. Card games: +2 points, a tie counts as a win, and the best card glows.",
+    "off": "Help is off: normal difficulty.",
+    "turn_on": "Turn help on",
+    "turn_off": "Play without help",
+    "pass": "Pass: {{n}} gems",
+    "pass_hint": "Still stuck? A pass for {{n}} gems counts this mini-game as won.",
+    "offer": "Your advisor will help you on the next attempt.",
+    "passed": "Pass used: the mini-game counts as won.",
+    "bonus_line": "Advisor's bonus"
+  },
+  "shop": {
+    "title": "Gem shop",
+    "wallet": "gems",
+    "supplies": "Supplies",
+    "heroes": "Recruit a hero early",
+    "buy": "Buy · {{n}}",
+    "too_poor": "Not enough gems. Win battles and daily challenges to earn more.",
+    "bought": "{{item}} bought.",
+    "recruited": "{{hero}} joins your squad!",
+    "owned": "In stock: {{n}}",
+    "no_heroes": "Every hero has already joined you.",
+    "note": "Gems are earned only by playing: battles, objectives and daily challenges.",
+    "item": {
+      "gold": {
+        "name": "Gold chest",
+        "desc": "Exchange gems for {{gold}} gold to recruit units and research."
+      },
+      "banner": {
+        "name": "War banner",
+        "desc": "+{{morale}} morale at the start of your next battle."
+      },
+      "scroll": {
+        "name": "Scroll of wisdom",
+        "desc": "In a quiz, restores 50/50, skip and hint once.",
+        "use": "Scroll ({{n}})",
+        "used": "Lifelines restored!"
+      }
+    }
+  },
+  "arcade": {
+    "title": "Mini-game hall",
+    "intro": "Replay any mini-game you have opened, as often as you like. Practice games never change your campaign. Opened: {{n}} / {{total}}.",
+    "play": "Play",
+    "locked": "Opens with {{country}}"
+  },
+  "story": {
+    "title": "Story",
+    "next": "Next",
+    "skip": "Skip",
+    "done": "Let's go",
+    "regent": "Vexar, the Shadow Regent",
+    "host": "Commander of {{country}}",
+    "narrator": "Chronicle",
+    "citadel": "Citadel of Shadows",
+    "prologue": {
+      "0": "A grey mist is spreading across the world. Wherever it passes, people forget their songs, their games and their history.",
+      "1": "I am Vexar, the Shadow Regent. A world without memory is a world that obeys. Every nation will bow to my Veil."
+    },
+    "TUN": {
+      "in_0": "Who goes there? The mist clouds my mind... I only know that no stranger crosses Tunisia without a fight!",
+      "in_1": "We're here to lift the Veil, commander. Pass three trials with us: a battle, a quiz on your land and a game of {{game}}. Then you'll remember who you are.",
+      "out_0": "The mist is lifting... I remember the souks, the olive groves, the cards slapping on the table! Thank you, {{hero}}.",
+      "out_1": "Welcome back, commander. One nation remembers. Many more to go."
+    },
+    "ITA": {
+      "in_0": "The ruins of Italy are silent. I can't even remember the taste of my grandmother's cooking. Leave, or face my legions!",
+      "in_1": "Then let's remind you. A fair fight, a quiz on your land, and a game of {{game}}.",
+      "out_0": "I remember! The piazzas, the songs, the long Sunday lunches. My fleet sails with you.",
+      "out_1": "Another nation remembers. The Veil is getting thinner."
+    },
+    "FRA": {
+      "in_0": "In France the village bells have stopped ringing. The mist whispers that you are the enemy.",
+      "in_1": "The mist lies. Three trials, and the bells will ring again.",
+      "out_0": "The bells are ringing! I remember every village fair. Our pilots will fly at your side.",
+      "out_1": "Vexar won't like that. Good."
+    },
+    "ESP": {
+      "in_0": "My fortress still stands, but I have forgotten why I guard it. Prove you are worthy, stranger.",
+      "in_1": "Spain hasn't forgotten you. We'll help you remember, one trial at a time.",
+      "out_0": "Now I remember why I guard this fortress: to protect our people's stories, not to hide them.",
+      "out_1": "Then guard them well, friend. We march on."
+    },
+    "EGY": {
+      "in_0": "The temple stones whisper a name: Vexar. He promised that the Nile would remember only him.",
+      "in_1": "Then we'll give the river its stories back.",
+      "in_2": "You've come far, little commander. But the sands of Egypt belong to my Veil now.",
+      "out_0": "The stones speak again, and they speak of my ancestors, not of Vexar.",
+      "out_1": "One of his strongholds has fallen. He'll be watching us closely now."
+    },
+    "JPN": {
+      "in_0": "The shrine is wrapped in fog. Discipline is all I have left... and it tells me to stop you.",
+      "in_1": "Discipline is part of your memory too. Show us, and we'll show you the rest.",
+      "in_2": "Each nation you free makes my Veil thinner. That ends here.",
+      "out_0": "The fog has left the shrine. I owe you my honour, {{hero}}.",
+      "out_1": "You owe us nothing. Just don't forget again."
+    },
+    "RUS": {
+      "in_0": "Snow covers the plains, and the mist covers my thoughts. Only the cold feels real.",
+      "in_1": "Hold on, commander. Warmth comes back with memory.",
+      "in_2": "Turn back now, and perhaps I'll let your squad keep its own memories.",
+      "out_0": "I feel warm again. I remember the stories told by the stove in winter.",
+      "out_1": "The Veil is cracking. Two roads lie ahead, and both lead to the Regent."
+    },
+    "BRA": {
+      "in_0": "The jungle has gone quiet. No drums, no football in the streets. Something is wrong.",
+      "in_1": "Let's bring the rhythm back. Battle, quiz, then {{game}}!",
+      "out_0": "Listen! The drums are back! Brazil is dancing again.",
+      "out_1": "Save me a dance for when this is over."
+    },
+    "IND": {
+      "in_0": "The fortress gates are sealed, and so is my mind. I can no longer tell friend from foe.",
+      "in_1": "We're friends, commander. The trials will prove it.",
+      "out_0": "The gates are open, and so is my mind. Forgive me, friends.",
+      "out_1": "Nothing to forgive. The mist fooled everyone."
+    },
+    "MEX": {
+      "in_0": "The pyramid steps are empty. The festival colours have faded to grey.",
+      "in_1": "The colours are still there. We'll find them together.",
+      "out_0": "The colours are back! Red, gold, green... the festival will go on.",
+      "out_1": "That's the brightest victory yet."
+    },
+    "ARG": {
+      "in_0": "Wind on the mountains, and nothing in my heart. The Regent said I would feel no pain this way.",
+      "in_1": "Forgetting isn't peace. Play this out with us, and you'll see.",
+      "in_2": "Clever trials, clever games. But I am still one step ahead of you.",
+      "out_0": "It hurts to remember... but these memories are mine. Thank you.",
+      "out_1": "Memory hurts sometimes. It's still worth keeping."
+    },
+    "MAR": {
+      "in_0": "The kasbah walls are high, and the mist higher still. Turn back, traveller.",
+      "in_1": "We've come too far to turn back. Three trials, commander.",
+      "in_2": "Free this land if you can. My citadel awaits anyone foolish enough to come.",
+      "out_0": "The kasbah shines again. And now I know where Vexar hides: in his Citadel of Shadows.",
+      "out_1": "Then that's where we'll end this, once every nation is free."
+    },
+    "finale": {
+      "call": "So, every nation remembers. Come to my Citadel of Shadows, {{hero}}. Let's end this.",
+      "in_0": "The Citadel of Shadows rises above the clouds, wrapped in the last of the mist.",
+      "in_1": "Twelve nations remember because of you. I will make the world forget your name.",
+      "in_2": "Every friend we've made stands behind us, Vexar. Your Veil ends today.",
+      "out_0": "Impossible... the Veil... is fading...",
+      "out_1": "The last of the mist pours out of the citadel and melts in the sunlight. All over the world, people remember their songs, their games and their stories.",
+      "out_2": "It's over. Now let's visit our friends again, without a battle this time.",
+      "go": "Face the Shadow Regent",
+      "epilogue": "See the ending",
+      "won_text": "Vexar is defeated and the Veil is gone. The whole world remembers!",
+      "lost_text": "The Regent holds his citadel for now. Strengthen your army and come back."
+    }
+  },
+  "hero": {
+    "level_up": "{{hero}} reached level {{n}}!",
+    "outfit_unlocked": "New outfit for {{hero}}: {{outfit}}"
+  }
+}

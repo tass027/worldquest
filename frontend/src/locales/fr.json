@@ -1,0 +1,1210 @@
+{
+  "common": {
+    "back": "Retour",
+    "close": "Fermer",
+    "next": "Suivant",
+    "cancel": "Annuler",
+    "confirm": "Confirmer",
+    "retry": "Réessayer",
+    "continue": "Continuer",
+    "loading": "Chargement…",
+    "practice": "Entraînement",
+    "play": "Jouer",
+    "yes": "Oui",
+    "no": "Non",
+    "save": "Enregistrer",
+    "on": "Activé",
+    "off": "Désactivé",
+    "true": "Vrai",
+    "false": "Faux",
+    "or": "ou",
+    "reset": "Réinitialiser",
+    "error": "Une erreur s'est produite. Réessaie.",
+    "offline": "Le jeu en ligne est indisponible pour l'instant. Ta progression est sauvegardée sur cet appareil."
+  },
+  "home": {
+    "kicker": "La campagne commence",
+    "logo1": "World",
+    "logo2": "Quest",
+    "tagline": "Conquiers le monde réel, un pays à la fois : déjoue son armée, maîtrise sa culture, remporte son jeu emblématique.",
+    "menu": "Menu principal",
+    "version": "v1.0 · 13+",
+    "motto": "Conquiers le monde, un pays à la fois",
+    "next": "Suivant : {{test}} · {{country}}",
+    "card_campaign": "Campagne",
+    "card_badge": "Prochaine médaille",
+    "daily_left": "Encore {{h}} h {{m}} min",
+    "daily_done": "Terminé aujourd'hui",
+    "pick_hero": "Choisir {{name}}"
+  },
+  "menu": {
+    "play": "Jouer la campagne",
+    "continue": "Continuer la campagne",
+    "quick": "Bataille rapide",
+    "armory": "Arsenal",
+    "collection": "Collection",
+    "settings": "Paramètres",
+    "commander": "Commandant",
+    "daily": "Défi du jour",
+    "tech": "Technologie",
+    "achievements": "Succès",
+    "leaderboard": "Classement",
+    "duel": "Duel entre amis",
+    "account": "Compte",
+    "campaign": "Carte de campagne",
+    "review": "Mode révision",
+    "practice": "Mini-jeux d'entraînement",
+    "shop": "Boutique",
+    "arcade": "Mini-jeux",
+    "start": "Commencer la campagne"
+  },
+  "hud": {
+    "conquered": "{{n}} / {{total}} conquis",
+    "gold": "Or",
+    "rank": "Grade"
+  },
+  "rank": {
+    "0": "Recrue",
+    "1": "Caporal",
+    "2": "Sergent",
+    "3": "Lieutenant",
+    "4": "Capitaine",
+    "5": "Commandant",
+    "6": "Colonel",
+    "7": "Général"
+  },
+  "state": {
+    "locked": "Verrouillé",
+    "available": "Disponible",
+    "conquered": "Conquis"
+  },
+  "region": {
+    "mediterranean": "Méditerranée",
+    "far_east": "Extrême-Orient",
+    "eurasia": "Eurasie",
+    "americas": "Amériques",
+    "crossroads": "Carrefours"
+  },
+  "force": {
+    "land": "Terre",
+    "air": "Air",
+    "sea": "Mer"
+  },
+  "unit": {
+    "infantry": {
+      "name": "Infanterie",
+      "short": "INF",
+      "desc": "Cœur de l'escouade, polyvalente"
+    },
+    "armor": {
+      "name": "Blindés",
+      "short": "BLI",
+      "desc": "Forts en terrain découvert"
+    },
+    "air": {
+      "name": "Aviation",
+      "short": "AIR",
+      "desc": "Rapide, frappe fort, fragile"
+    },
+    "navy": {
+      "name": "Marine",
+      "short": "MAR",
+      "desc": "Contrôle les côtes et les mers"
+    }
+  },
+  "weather": {
+    "clear": "Dégagé",
+    "cloudy": "Nuageux",
+    "rain": "Pluie",
+    "fog": "Brouillard",
+    "snow": "Neige",
+    "storm": "Orage",
+    "sandstorm": "Tempête de sable"
+  },
+  "world": {
+    "title": "Carte du monde",
+    "subtitle": "Vrai globe satellite · vraies frontières · soleil à l'heure locale",
+    "subtitle2d": "Vraies frontières · carte 2D",
+    "pins": "Repères des pays",
+    "help": "Glisse pour tourner · molette pour zoomer · clique sur un repère",
+    "help2d": "Glisse pour déplacer · pince ou molette pour zoomer · touche un repère",
+    "view2d": "Carte 2D",
+    "view3d": "Globe 3D",
+    "meta": "Niveau {{level}} · {{region}} · {{time}} heure locale",
+    "level": "Niveau {{level}}",
+    "boss": "Boss de la région",
+    "weather": "{{temp}} °C · {{sky}}",
+    "test_battle": "Bataille",
+    "test_quiz": "Quiz",
+    "test_minigame": "Mini-jeu : {{game}}",
+    "enemy_forces": "Forces ennemies",
+    "tip": "Fort en {{strong}}, faible en {{weak}}.",
+    "attack": "Attaquer : {{country}}",
+    "continue_quiz": "Continuer : quiz",
+    "continue_minigame": "Continuer : mini-jeu",
+    "continue_null": "Voir la victoire",
+    "view_card": "Voir la carte de collection",
+    "sheet": "Fiche pays",
+    "locked_hint": "Conquiers {{country}} pour dissiper le brouillard.",
+    "help_offer": "Combat difficile ? Ton conseiller affaiblira l'ennemi et te donnera un indice au prochain essai.",
+    "hover_forces": "Puissance ennemie {{power}} · {{time}}",
+    "hover_game": "Mini-jeu : {{game}}"
+  },
+  "quiz": {
+    "title": "Quiz · {{country}}",
+    "counter": "Question {{n}} sur {{total}}",
+    "time": "Temps",
+    "lifelines": "Jokers",
+    "fifty": "50/50",
+    "skip": "Passer",
+    "hint": "Indice",
+    "streak": "Série",
+    "attack_bonus": "+{{pct}} % d'attaque",
+    "listen": "Écouter",
+    "audio_unsupported": "La synthèse vocale n'est pas disponible dans ce navigateur.",
+    "correct": "Correct ! +{{xp}} XP · vitesse +{{bonus}}",
+    "wrong": "Pas tout à fait.",
+    "timeout": "Temps écoulé.",
+    "finish": "Voir les résultats",
+    "submit_order": "Valider l'ordre",
+    "move_up": "Monter",
+    "move_down": "Descendre",
+    "fifty_na": "Le 50/50 n'est pas utilisable sur cette question.",
+    "skip_na": "Plus aucune question de rechange.",
+    "streak_toast": "Série ×{{n}} — +{{pct}} % d'attaque à ta prochaine bataille !",
+    "result": "Résultat du quiz",
+    "score": "{{n}} / {{total}}",
+    "perfect": "Quiz parfait !",
+    "passed": "Bravo — épreuve réussie.",
+    "failed": "Moins de 3 bonnes réponses : une pénalité d'or s'applique. Révise et réessaie.",
+    "streak_carry": "Ta meilleure série donne +{{pct}} % d'attaque à ta prochaine bataille.",
+    "hint_removed": "Une mauvaise réponse a été retirée.",
+    "hint_na": "Pas d'indice pour cette question."
+  },
+  "reward": {
+    "gold": "Or",
+    "xp": "XP",
+    "streak": "Série"
+  },
+  "sheet": {
+    "title": "Fiche pays",
+    "capital": "Capitale",
+    "region": "Région",
+    "local_time": "Heure locale",
+    "known_for": "Célèbre pour",
+    "minigame": "Jeu emblématique",
+    "local_word": "Mot local",
+    "start_quiz": "Commencer le quiz"
+  },
+  "victory": {
+    "kicker": "Territoire sécurisé",
+    "summary": "Bataille gagnée · Quiz {{quiz}}/5 · {{game}} gagné",
+    "cards": "Cartes",
+    "ally": "Unité alliée",
+    "unlocked_outfit": "Nouvelle tenue et peinture de visage de {{country}} débloquées dans le créateur de commandant.",
+    "continue_to": "Continuer vers {{country}}",
+    "back_map": "Retour à la carte",
+    "replay": "Rejouer le quiz pour un score parfait",
+    "conquered": "Pays conquis !",
+    "hero_next": "{{hero}} est au niveau {{n}}. Prochaine tenue ({{outfit}}) au niveau {{level}}.",
+    "hero_level": "{{hero}} est au niveau {{n}}. Toutes les tenues sont débloquées."
+  },
+  "collection": {
+    "title": "Collection",
+    "count": "{{n}} / {{total}} cartes",
+    "number": "#{{n}}",
+    "locked_card": "Carte verrouillée",
+    "earn": "Conquiers {{country}} pour gagner cette carte."
+  },
+  "minigame": {
+    "title": "{{game}} — {{country}}",
+    "rules": "Règles",
+    "won": "Tu as gagné !",
+    "lost": "Pas cette fois",
+    "won_text": "Le mini-jeu est remporté.",
+    "lost_text": "Entraîne-toi un peu, puis réessaie — le pays reste disponible.",
+    "practice_first": "Mode entraînement",
+    "coming_soon": "Ce mini-jeu est en préparation.",
+    "chkoba": {
+      "name": "Chkobba",
+      "goal": "Marque plus de points que ton adversaire en une manche.",
+      "rules": "Joue une carte pour prendre une carte de même valeur sur la table, ou plusieurs cartes dont la somme est égale (une carte seule de même valeur doit être prise en priorité). Vider la table, c'est une chkobba (+1). À la fin : le plus de cartes +1, le plus de deniers +1, le 7 de deniers (haya) +1, le plus de sept (bermila) +1."
+    },
+    "scopa": {
+      "name": "Scopa",
+      "goal": "Marque plus de points que ton adversaire en une manche.",
+      "rules": "Prends les cartes de même valeur sur la table, ou un groupe dont la somme égale ta carte (la carte seule en priorité). Vider la table, c'est une scopa (+1). À la fin : le plus de cartes, le plus de deniers, le settebello (7 de deniers) et la primiera rapportent chacun +1."
+    },
+    "blocks": {
+      "name": "Blocs",
+      "goal": "Complète des lignes pour sécuriser le territoire.",
+      "rules": "Des formes tombent et s'empilent. Déplace-les et fais-les tourner pour compléter des lignes, qui disparaissent. Complète le nombre de lignes demandé avant que la pile atteigne le haut. Flèches / glisser ; haut ou toucher pour tourner ; espace ou glisser vers le bas pour lâcher.",
+      "status": "Lignes {{n}}/{{target}} · {{score}} pts",
+      "next": "SUIVANT"
+    },
+    "petanque": {
+      "name": "Pétanque",
+      "goal": "Finis plus près du cochonnet que ton rival.",
+      "rules": "Chaque camp lance trois boules. Règle l'angle et la puissance, puis lance. À la fin, chaque boule plus proche du cochonnet que la meilleure du rival marque un point. Gagne la mène pour gagner.",
+      "status": "Boules : toi {{me}} · rival {{rival}}",
+      "hint": "Bouge pour viser, maintiens pour charger la puissance, relâche pour lancer.",
+      "tie": "Égalité parfaite : la mène est rejouée.",
+      "result": "Mène gagnée avec {{pts}} point(s).",
+      "you": "Ta meilleure : {{d}} cm",
+      "rival": "Meilleure du rival : {{d}} cm"
+    },
+    "shogi": {
+      "name": "Shogi",
+      "goal": "Mets le roi adverse échec et mat.",
+      "rules": "Les échecs japonais sur un plateau 9×9. Les pièces capturées changent de camp et peuvent être reposées sur n'importe quelle case vide. Les pièces qui atteignent les trois dernières rangées peuvent être promues. Un pion ne peut pas être parachuté sur une colonne où tu as déjà un pion non promu, ni pour donner mat immédiatement.",
+      "letters": "Noms des pièces",
+      "check": "Échec !",
+      "promote_q": "Promouvoir cette pièce ?",
+      "keep": "Garder",
+      "promote": "Promouvoir",
+      "draw": "Trop long : la partie recommence.",
+      "p": {
+        "K": "R",
+        "R": "T",
+        "B": "F",
+        "G": "O",
+        "S": "A",
+        "N": "C",
+        "L": "L",
+        "P": "P",
+        "+R": "+T",
+        "+B": "+F",
+        "+S": "+A",
+        "+N": "+C",
+        "+L": "+L",
+        "+P": "+P"
+      },
+      "info_hint": "Pointe une pièce pour voir comment elle se déplace.",
+      "piece": {
+        "K": {
+          "name": "Roi",
+          "moves": "Un pas dans n'importe quelle direction. Protège-le : s'il est mat, la partie est perdue."
+        },
+        "R": {
+          "name": "Tour",
+          "moves": "Autant de cases qu'on veut en ligne droite : avant, arrière ou côté."
+        },
+        "B": {
+          "name": "Fou",
+          "moves": "Autant de cases qu'on veut en diagonale."
+        },
+        "G": {
+          "name": "Général d'or",
+          "moves": "Un pas en ligne droite ou en diagonale vers l'avant. Jamais en diagonale vers l'arrière."
+        },
+        "S": {
+          "name": "Général d'argent",
+          "moves": "Un pas en diagonale, ou tout droit vers l'avant."
+        },
+        "N": {
+          "name": "Cavalier",
+          "moves": "Saute de deux cases en avant et une sur le côté. Seulement vers l'avant."
+        },
+        "L": {
+          "name": "Lance",
+          "moves": "Autant de cases qu'on veut tout droit vers l'avant."
+        },
+        "P": {
+          "name": "Pion",
+          "moves": "Un pas tout droit vers l'avant."
+        },
+        "+R": {
+          "name": "Roi dragon",
+          "moves": "Comme la tour, plus un pas en diagonale."
+        },
+        "+B": {
+          "name": "Cheval dragon",
+          "moves": "Comme le fou, plus un pas en ligne droite."
+        },
+        "+G": {
+          "name": "Pièce promue",
+          "moves": "Se déplace comme un général d'or."
+        }
+      }
+    },
+    "senet": {
+      "name": "Senet",
+      "goal": "Sors toutes tes pièces du plateau en premier.",
+      "rules": "Lance quatre bâtonnets (1 à 5 cases). Avance une pièce sur le parcours en S de 30 cases. Tomber sur une pièce ennemie isolée échange les places ; deux pièces côte à côte se protègent. La case 27 te renvoie à la 15. Sors depuis les dernières cases.",
+      "throw": "Lancer les bâtonnets",
+      "square": "Case {{n}}",
+      "borne": "Sorties : toi {{me}} · rival {{rival}}"
+    },
+    "dominoes": {
+      "name": "Dominos",
+      "goal": "Pose tous tes dominos avant ton adversaire.",
+      "rules": "Pose à un bout de la ligne un domino qui porte le même nombre. Si tu ne peux pas jouer, pioche. Le premier qui vide sa main gagne ; si le jeu est bloqué, le plus petit total de points gagne.",
+      "boneyard": "Pioche : {{n}}",
+      "left": "Jouer au bout gauche",
+      "right": "Jouer au bout droit",
+      "tile": "Domino {{a}}–{{b}}",
+      "draw": "Piocher",
+      "pass": "Passer",
+      "tie": "Bloqué à égalité : nouvelle main.",
+      "blocked": "Partie bloquée. Tes points : {{n}}"
+    },
+    "penalty": {
+      "name": "Tirs au but",
+      "goal": "Marque plus de buts que le rival en cinq tirs chacun.",
+      "rules": "Au tir : vise avec le repère et relâche sur la barre de puissance. Au but : choisis où plonger. Cinq tirs chacun, puis mort subite.",
+      "score": "Toi {{me}} – {{rival}} Rival",
+      "aim": "Touche pour fixer la visée.",
+      "power": "Touche pour fixer la puissance.",
+      "dive": "Touche là où tu plonges.",
+      "res": {
+        "save": "Arrêt",
+        "miss": "Raté",
+        "goal": "But !"
+      }
+    },
+    "memory": {
+      "name": "Paires",
+      "goal": "Trouve toutes les paires avant la fin des coups.",
+      "rules": "Retourne deux cartes par coup. Les images identiques restent visibles. Vide le plateau dans la limite de coups.",
+      "card": "Carte {{n}}",
+      "status": "Paires {{found}}/{{pairs}} · coups {{moves}}/{{max}}"
+    },
+    "ctl": {
+      "left": "Gauche",
+      "rotate": "Tourner",
+      "right": "Droite",
+      "drop": "Lâcher"
+    },
+    "mancala": {
+      "name": "Mancala",
+      "goal": "Rassembler plus de graines dans ton grenier que ton adversaire.",
+      "rules": "Touche un de tes trous (rangée du bas) pour semer ses graines une à une dans le sens inverse des aiguilles d'une montre. Dernière graine dans ton grenier : tu rejoues. Dernière graine dans un de tes trous vide : tu la captures avec les graines d'en face. Quand un côté est vide, chacun garde les graines de son côté.",
+      "pit": "Trou de {{n}} graines",
+      "final": "Final : toi {{me}} · adversaire {{rival}}"
+    },
+    "loteria": {
+      "name": "Loterie des drapeaux",
+      "goal": "Compléter une ligne, une colonne ou une diagonale avant ton adversaire.",
+      "rules": "L'annonceur montre un drapeau à la fois. Touche ce drapeau sur ta grille avant l'annonce suivante, sinon l'occasion est perdue. La première ligne complète gagne (l'égalité est pour toi).",
+      "ready": "Prépare-toi…",
+      "status": "Annonce {{n}} / {{total}}"
+    },
+    "sapo": {
+      "name": "Lancer de la grenouille",
+      "goal": "Atteindre le score visé avant la fin de tes jetons.",
+      "rules": "Touche une fois pour fixer la visée pendant que le repère balaie, puis une deuxième fois pour fixer la force. La bouche de la grenouille vaut 50, les trous 25, 15 ou 10, la table 5.",
+      "aim": "Touche pour fixer la visée",
+      "power": "Touche pour fixer la force",
+      "status": "{{score}} / {{target}} pts · jeton {{n}}/{{max}}"
+    },
+    "interrupted": "La partie a été interrompue par un rechargement de la page : elle compte comme une défaite.",
+    "gold_lost": "−{{n}} pièces d'or perdues",
+    "gold_won": "+{{n}} pièces d'or"
+  },
+  "cards": {
+    "capture": "Prendre",
+    "card": "{{rank}} de {{suit}}",
+    "deck": "Paquet : {{n}}",
+    "piles": "Prises — toi {{me}} · rival {{rival}}",
+    "sweeps_chkoba": "Chkobba — toi {{me}} · rival {{rival}}",
+    "sweeps_scopa": "Scope — toi {{me}} · rival {{rival}}",
+    "sweep_chkoba": "Chkobba !",
+    "sweep_scopa": "Scopa !",
+    "your_turn": "À toi",
+    "ai_turn": "Le rival réfléchit…",
+    "opponent": "Rival",
+    "you": "Toi",
+    "total": "Total",
+    "won": "Manche gagnée !",
+    "lost": "Manche perdue",
+    "tie": "Égalité — on rejoue",
+    "replay": "Jouer une autre manche",
+    "suit": {
+      "coins": "deniers",
+      "cups": "coupes",
+      "swords": "épées",
+      "clubs": "bâtons"
+    },
+    "score": {
+      "cards": "Le plus de cartes",
+      "coins": "Le plus de deniers",
+      "haya": "7 de deniers (haya)",
+      "settebello": "Settebello",
+      "bermila": "Le plus de sept (bermila)",
+      "primiera": "Primiera",
+      "sweeps": "Balayages"
+    },
+    "round_over": "Manche terminée"
+  },
+  "tutorial": {
+    "step": "Étape {{n}} sur {{total}}",
+    "skip": "Passer",
+    "start": "Lancer la campagne",
+    "title0": "Ta campagne",
+    "body0": "Conquiers les pays un par un. Chaque pays a trois épreuves : une bataille, un quiz et son mini-jeu emblématique.",
+    "title1": "Le brouillard",
+    "body1": "Les pays dans le brouillard sont verrouillés. Conquérir un pays dissipe le brouillard sur les suivants — d'abord un chemin, puis des routes qui bifurquent.",
+    "title2": "Prépare-toi bien",
+    "body2": "Compose ta force à l'Arsenal. Chaque ennemi a des forces et des faiblesses — ton conseiller te dira lesquelles.",
+    "title3": "Apprends en jouant",
+    "body3": "Les séries au quiz renforcent ton attaque. Chaque conquête ajoute une carte de collection avec un mot local à apprendre."
+  },
+  "advisor": {
+    "name": "Conseiller de terrain",
+    "select_available": "{{country}} est à portée, Commandant. Prépare la force et nous avançons.",
+    "select_locked": "{{country}} est encore dans le brouillard. Sécurise d'abord le pays précédent.",
+    "armory_tip": "Renseignements sur {{country}} : leur {{weak}} est faible. Compose ta force en conséquence.",
+    "battle_start": "Crépuscule sur {{country}}, conditions : {{weather}}. Tiens la ligne, Commandant.",
+    "battle_boss": "{{country}} commande la région. Attends-toi à trois vagues.",
+    "hint_offer": "Déjà trois tentatives. J'ai organisé du soutien : l'ennemi sera plus faible la prochaine fois, et le quiz a un indice prêt.",
+    "victory": "{{country}} est sécurisé. La route est ouverte.",
+    "victory_branch": "{{country}} est sécurisé — et deux routes s'ouvrent. Choisis ton prochain front."
+  },
+  "settings": {
+    "language": "Langue",
+    "title": "Paramètres",
+    "graphics": "Graphismes",
+    "quality": "Qualité",
+    "quality_hint": "Auto choisit le meilleur niveau pour cet appareil.",
+    "auto_detected": "Auto ({{tier}})",
+    "auto": "Auto",
+    "q_low": "Basse",
+    "q_medium": "Moyenne",
+    "q_high": "Haute",
+    "map": "Carte du monde",
+    "map_hint": "La carte 2D est plus légère et s'affiche par défaut sur téléphone.",
+    "map_3d": "Globe 3D",
+    "map_2d": "Carte 2D",
+    "data_saver": "Économie de données",
+    "data_saver_hint": "Textures plus petites et pas de météo en direct.",
+    "audio": "Audio",
+    "music": "Musique",
+    "sfx": "Effets sonores",
+    "voice": "Voix",
+    "voice_hint": "Le conseiller et les questions audio parlent à voix haute.",
+    "subtitles": "Sous-titres",
+    "accessibility": "Accessibilité",
+    "text_size": "Taille du texte",
+    "high_contrast": "Contraste élevé",
+    "color_blind": "Palette daltonien",
+    "color_blind_hint": "Remplace le rouge et le vert par du bleu et de l'orange.",
+    "reduced_motion": "Réduire les animations",
+    "language_hint": "L'arabe passe toute l'interface de droite à gauche.",
+    "data": "Sauvegarde",
+    "export": "Exporter la sauvegarde",
+    "export_hint": "Télécharge ta progression dans un fichier.",
+    "reset": "Réinitialiser la progression",
+    "reset_hint": "Recommence la campagne depuis la Tunisie.",
+    "reset_title": "Effacer toute la progression ?",
+    "reset_body": "Les conquêtes, l'or, les cartes et les succès seront effacés. Les paramètres sont conservés. Action irréversible.",
+    "reset_confirm": "Effacer la progression",
+    "reset_done": "Progression réinitialisée."
+  },
+  "tech": {
+    "title": "Technologie",
+    "subtitle": "Améliorations permanentes pour ton armée",
+    "research": "Rechercher",
+    "researched": "{{name}} recherché (niveau {{level}}).",
+    "maxed": "Recherche complète",
+    "requires": "Nécessite {{name}}",
+    "level": "Niveau {{n}} sur {{max}}",
+    "branch": {
+      "weapons": "Armes",
+      "army": "Armée",
+      "support": "Soutien"
+    },
+    "node": {
+      "rifles": "Fusils de précision",
+      "optics": "Optique de terrain",
+      "munitions": "Munitions lourdes",
+      "plating": "Blindage composite",
+      "avionics": "Avionique",
+      "naval": "Génie naval",
+      "logistics": "Logistique",
+      "medicine": "Médecine de terrain",
+      "command": "École de commandement"
+    },
+    "effect": {
+      "atk_infantry": "+{{pct}} % d'attaque de l'infanterie",
+      "atk_armor": "+{{pct}} % d'attaque des blindés",
+      "atk_air": "+{{pct}} % d'attaque aérienne",
+      "atk_navy": "+{{pct}} % d'attaque navale",
+      "def_all": "+{{pct}} % de défense",
+      "supplies": "+{{pct}} % de ravitaillement au départ",
+      "morale": "+{{pct}} % de moral au départ",
+      "spy": "+{{pct}} % de chances de sabotage",
+      "hero": "+{{pct}} % de charge du pouvoir du héros",
+      "heal": "+{{pct}} % de soin de la trousse médicale"
+    }
+  },
+  "achievements": {
+    "title": "Succès",
+    "count": "{{n}} médailles sur {{total}}",
+    "missions": "Missions",
+    "badges": "Médailles",
+    "unlocked": "Débloqué",
+    "completed": "Terminé",
+    "earned": "Médaille obtenue : {{name}} (+{{gold}} or)",
+    "mission_done": "Mission accomplie : {{name}} (+{{gold}} or)",
+    "list": {
+      "first_conquest": {
+        "name": "Premier drapeau",
+        "desc": "Conquiers ton premier pays."
+      },
+      "perfect_quiz": {
+        "name": "Esprit sans faille",
+        "desc": "Réponds correctement à toutes les questions d'un quiz."
+      },
+      "scholar": {
+        "name": "Érudit",
+        "desc": "Donne 40 bonnes réponses."
+      },
+      "no_losses": {
+        "name": "Discipline de fer",
+        "desc": "Conquiers un pays sans perdre une unité."
+      },
+      "streak_5": {
+        "name": "Sur sa lancée",
+        "desc": "Atteins une série de 5 bonnes réponses."
+      },
+      "mediterranean": {
+        "name": "Maître de la mer entre les terres",
+        "desc": "Conquiers toute la région Méditerranée."
+      },
+      "collector": {
+        "name": "Collectionneur",
+        "desc": "Collectionne 6 cartes de pays."
+      },
+      "games_master": {
+        "name": "Maître des jeux",
+        "desc": "Gagne 8 mini-jeux."
+      },
+      "daily_3": {
+        "name": "Chaque jour",
+        "desc": "Termine le défi du jour 3 jours de suite."
+      },
+      "engineer": {
+        "name": "Ingénieur",
+        "desc": "Recherche 5 niveaux de technologie."
+      },
+      "around_the_world": {
+        "name": "Le tour du monde",
+        "desc": "Conquiers tous les pays."
+      },
+      "secret_comeback": {
+        "name": "Ne jamais abandonner",
+        "desc": "Gagner un mini-jeu après l'avoir perdu au moins deux fois de suite."
+      },
+      "secret_recruiter": {
+        "name": "Recruteur pressé",
+        "desc": "Recruter un héros en avance avec des gemmes."
+      },
+      "secret_arcade": {
+        "name": "Habitué",
+        "desc": "Jouer 5 parties dans la salle des mini-jeux."
+      },
+      "secret_veteran": {
+        "name": "Commandant vétéran",
+        "desc": "Gagner 10 batailles."
+      }
+    },
+    "mission": {
+      "europe_flawless": "Sécurise 3 pays européens sans perdre une unité",
+      "perfect_quizzes": "Réussis 3 quiz parfaits",
+      "win_minigames": "Gagne 5 mini-jeux",
+      "answer_50": "Réponds à 50 questions"
+    },
+    "hall": "Salle d'honneur",
+    "weekly": "Défis de la semaine",
+    "weekly_note": "Nouveaux défis chaque lundi. Les gemmes sont versées dès qu'un objectif est atteint.",
+    "hidden_name": "Badge secret",
+    "hidden_desc": "Continue à jouer pour découvrir comment gagner ce badge.",
+    "week": {
+      "battles": "Gagner {{n}} batailles",
+      "answers": "Donner {{n}} bonnes réponses au quiz",
+      "minigames": "Gagner {{n}} mini-jeux de pays",
+      "perfect": "Finir {{n}} quiz sans faute",
+      "practice": "Jouer {{n}} parties dans la salle des mini-jeux",
+      "research": "Terminer {{n}} améliorations de recherche"
+    }
+  },
+  "daily": {
+    "title": "Défi du jour",
+    "heading": "Le défi d'aujourd'hui",
+    "body": "Cinq questions du monde entier, les mêmes pour tous les commandants aujourd'hui. Pays à l'honneur : {{country}}.",
+    "per_correct": "par bonne réponse",
+    "perfect_bonus": "bonus parfait",
+    "streak": "jours de suite",
+    "start": "Commencer le défi",
+    "replay": "Rejouer (entraînement)",
+    "done": "Terminé aujourd'hui avec {{score}} points."
+  },
+  "review": {
+    "title": "Mode révision",
+    "count": "{{n}} questions à réviser",
+    "intro": "Voici les questions que tu as ratées. Réponds-y correctement pour les retirer de la liste.",
+    "start": "Réviser {{n}} questions",
+    "empty_title": "Rien à réviser",
+    "empty": "Tu n'as aucune question ratée. Bravo, commandant."
+  },
+  "campaign": {
+    "title": "Carte de campagne",
+    "north": "N",
+    "progress": "{{n}} sur {{total}} conquis",
+    "globe": "Ouvrir le globe"
+  },
+  "account": {
+    "title": "Compte",
+    "login": "Se connecter",
+    "register": "Créer un compte",
+    "why": "Un compte est facultatif. Il synchronise ta campagne entre appareils et t'inscrit au classement.",
+    "username": "Nom de commandant (public)",
+    "password": "Mot de passe (8 caractères ou plus)",
+    "email_optional": "E-mail (facultatif, jamais affiché)",
+    "consent": "J'accepte la politique de confidentialité et que mon nom de commandant et mon score apparaissent au classement public.",
+    "privacy": "Nous ne stockons que ton nom, ton e-mail facultatif, ta sauvegarde et tes scores. Tu peux tout exporter ou supprimer à tout moment depuis cette page.",
+    "signed_in": "Connecté en tant que {{name}}",
+    "sync_on": "Sauvegarde cloud active : la progression se synchronise automatiquement.",
+    "export": "Télécharger mes données",
+    "logout": "Se déconnecter",
+    "logged_out": "Déconnecté.",
+    "delete": "Supprimer le compte",
+    "delete_title": "Supprimer ton compte ?",
+    "delete_body": "Ta sauvegarde cloud, tes scores et ton historique de duels seront effacés du serveur. Ta partie locale sur cet appareil reste.",
+    "delete_confirm": "Supprimer définitivement",
+    "deleted": "Compte supprimé.",
+    "welcome": "Bienvenue, {{name}}.",
+    "err_credentials": "Nom ou mot de passe incorrect.",
+    "err_throttled": "Trop de tentatives. Réessaie plus tard.",
+    "err_taken": "Ce nom est déjà pris.",
+    "err_consent": "Accepte la politique de confidentialité pour créer un compte.",
+    "err_password": "Choisis un mot de passe plus solide (8 caractères ou plus, pas trop courant).",
+    "err_generic": "Une erreur s'est produite. Réessaie."
+  },
+  "leaderboard": {
+    "title": "Classement",
+    "season": "Saison {{n}}",
+    "commander": "Commandant",
+    "conquered": "Conquis",
+    "score": "Score",
+    "offline": "Le classement est inaccessible pour le moment. Continue tes conquêtes : ton score apparaîtra ici dès ton retour en ligne.",
+    "empty": "Aucun commandant cette saison. Sois le premier !",
+    "join": "Connecte-toi pour apparaître au classement.",
+    "play": "Continuer à jouer"
+  },
+  "duel": {
+    "title": "Duel entre amis",
+    "need_account": "Les duels nécessitent un compte pour que le serveur puisse arbitrer.",
+    "create": "Créer un duel",
+    "create_hint": "Choisis le pays sur lequel portera ton duel de quiz.",
+    "create_btn": "Créer et obtenir un code",
+    "join": "Rejoindre un ami",
+    "join_btn": "Rejoindre",
+    "code": "Code du duel",
+    "room": "Duel {{code}}",
+    "share": "Partage ce code avec ton ami : {{code}}",
+    "joining": "Connexion…",
+    "waiting": "En attente de ton adversaire…",
+    "starting": "Les deux commandants sont là. Prépare-toi !",
+    "not_found": "Duel introuvable ou déjà complet.",
+    "you_win": "Tu gagnes le duel !",
+    "they_win": "{{name}} gagne le duel",
+    "draw": "Match nul",
+    "again": "Nouveau duel",
+    "offline": "Les duels ont besoin d'une connexion au serveur du jeu, qui est injoignable pour le moment. Réessaie dans un instant, ou continue en solo.",
+    "lost": "La connexion avec ton adversaire a été perdue."
+  },
+  "ds": {
+    "title": "WorldQuest",
+    "tagline": "Conquérir · Apprendre · Explorer",
+    "empire": {
+      "player": "Ton empire",
+      "enemy": "Empire ennemi"
+    },
+    "vs": "Contre",
+    "gold": "Or",
+    "gems": "Gemmes",
+    "level": "Niv. {{n}}",
+    "level_label": "Niveau",
+    "objectives": "Objectifs",
+    "prev": "Précédent",
+    "next": "Suivant",
+    "nav": {
+      "home": "Accueil",
+      "map": "Carte",
+      "achievements": "Succès",
+      "settings": "Paramètres",
+      "language": "Langue"
+    }
+  },
+  "wf": {
+    "unit": {
+      "infantry": "Infanterie",
+      "sniper": "Tireurs d'élite",
+      "heavy": "Lourds",
+      "tank": "Chars",
+      "artillery": "Artillerie",
+      "helicopter": "Hélicoptères"
+    },
+    "pb": {
+      "army": "Ton armée",
+      "total": "Unités au total",
+      "total_value": "{{n}} / {{cap}}",
+      "less": "Moins de {{unit}}",
+      "more": "Plus de {{unit}}",
+      "owned": "Possédés {{n}}",
+      "recruit": "+{{n}} · {{gold}}",
+      "no_gold": "Pas assez d'or.",
+      "recruited": "{{n}} {{unit}} recrutés.",
+      "loadout": "Équipement et pouvoirs",
+      "weapons": "Armes",
+      "abilities": "Capacités (choisis-en {{n}})",
+      "formation": "Formation",
+      "info": "Infos de bataille",
+      "terrain": "Terrain : {{name}}",
+      "bonus": "Bonus : +{{pct}} % de défense",
+      "weather": "Météo : {{name}}",
+      "enemy_power": "Puissance ennemie",
+      "your_power": "Ta puissance",
+      "start": "Lancer la bataille",
+      "target": "Cible",
+      "vs_label": "Ton empire contre l'empire ennemi"
+    },
+    "weapon": {
+      "rifle": {
+        "name": "Fusil d'assaut",
+        "desc": "Attaque de l'infanterie +15 %"
+      },
+      "marksman": {
+        "name": "Fusil de précision",
+        "desc": "Attaque des tireurs d'élite +25 %"
+      },
+      "sidearm": {
+        "name": "Arme de poing",
+        "desc": "Défense des unités à pied +10 %, replis plus sûrs"
+      },
+      "grenade": {
+        "name": "Grenades",
+        "desc": "Infanterie et lourds +20 % contre les blindés"
+      }
+    },
+    "ability": {
+      "air": {
+        "name": "Soutien aérien",
+        "desc": "Frappe efficace contre les chars, les lourds et l'artillerie. Recharge 4."
+      },
+      "shield": {
+        "name": "Bouclier",
+        "desc": "Divise tes pertes par deux pendant 2 manches. Recharge 5."
+      },
+      "heal": {
+        "name": "Soins",
+        "desc": "25 % des unités à pied tombées reprennent le combat, +10 de moral. Recharge 5."
+      },
+      "bomb": {
+        "name": "Bombardement",
+        "desc": "Frappe sur toute l'armée ennemie, −10 de moral ennemi. Recharge 6."
+      }
+    },
+    "formation": {
+      "defensive": {
+        "name": "Défensive",
+        "desc": "Attaque −15 %, défense +25 %, moral plus stable"
+      },
+      "balanced": {
+        "name": "Équilibrée",
+        "desc": "Aucun modificateur"
+      },
+      "offensive": {
+        "name": "Offensive",
+        "desc": "Attaque +25 %, défense −15 %, le moral baisse plus vite"
+      }
+    },
+    "terrain": {
+      "open": "Terrain découvert",
+      "urban": "Urbain",
+      "mountain": "Montagne",
+      "desert": "Désert",
+      "forest": "Forêt",
+      "coast": "Côte"
+    },
+    "weather": {
+      "clear": "Dégagé",
+      "rain": "Pluie",
+      "sandstorm": "Tempête de sable",
+      "snow": "Neige",
+      "fog": "Brouillard"
+    },
+    "b": {
+      "empire_player": "Ton empire",
+      "empire_enemy": "Empire ennemi",
+      "obj_defeat": "Vaincre l'armée ennemie",
+      "obj_hold": "Tenir le point stratégique ({{n}}/{{max}})",
+      "obj_losses": "Bonus : garder les pertes sous {{pct}} %",
+      "morale": "Moral",
+      "terrain_bonus": "Bonus de terrain",
+      "turn": "Tour {{n}} / {{max}}",
+      "range_1": "Courte portée",
+      "range_2": "Moyenne portée",
+      "range_3": "Longue portée",
+      "minimap": "Mini-carte : les repères bleus sont tes unités, les rouges celles de l'ennemi",
+      "withdraw_title": "Se retirer de la bataille ?",
+      "withdraw_text": "Ton armée est à longue portée. Te replier maintenant termine la bataille par une défaite, mais sauve tes unités restantes.",
+      "withdraw_confirm": "Se retirer"
+    },
+    "action": {
+      "attack": "Attaquer",
+      "defend": "Défendre",
+      "advance": "Avancer",
+      "retreat": "Reculer"
+    },
+    "action_desc": {
+      "attack": "Les unités à portée tirent à pleine puissance (touche 1)",
+      "defend": "Défense ×1,5 cette manche, +5 de moral ; pas deux fois de suite (touche 2)",
+      "advance": "Réduis la distance, puis tire à mi-puissance (touche 3)",
+      "retreat": "Recule, pertes ×0,6, +8 de moral ; à longue portée tu te retires (touche 4)"
+    },
+    "log": {
+      "start": "Bataille pour {{country}} — {{terrain}}, {{weather}}. Donne ton premier ordre.",
+      "fire_player": "Ton armée ouvre le feu : −{{n}} unités ennemies",
+      "fire_enemy": "Tir ennemi : −{{n}} de tes unités",
+      "ability_player": "{{name}} ! −{{n}}",
+      "ability_enemy": "{{name}} ennemi ! −{{n}}",
+      "advance_player": "Ton armée avance.",
+      "advance_enemy": "L'ennemi avance.",
+      "retreat_player": "Ton armée recule.",
+      "retreat_enemy": "L'ennemi recule.",
+      "defend_player": "Ton armée se retranche.",
+      "defend_enemy": "L'ennemi se retranche.",
+      "hold": "Point stratégique tenu : {{n}}/{{max}}",
+      "decisive_player": "Coup décisif !",
+      "decisive_enemy": "L'ennemi porte un coup rude !",
+      "objective_defeat": "Objectif accompli : armée ennemie vaincue !",
+      "objective_hold": "Objectif accompli : point stratégique sécurisé !"
+    },
+    "end": {
+      "win": "Victoire",
+      "lose": "Défaite",
+      "withdrawn": "Retraite",
+      "win_text": "{{country}} est à toi. Unités perdues : {{n}}.",
+      "lose_text": "L'armée de {{country}} a tenu. Unités perdues : {{n}}. Ajuste ton armée et réessaie.",
+      "obj_defeat": "Vaincre l'armée ennemie",
+      "obj_hold": "Tenir le point stratégique",
+      "obj_losses": "Limiter les pertes",
+      "xp": "Expérience",
+      "card": "Nouvelle carte : {{country}}",
+      "retry": "Retour à la préparation",
+      "next": "Continuer vers le quiz",
+      "stars": "{{n}} étoiles sur 3",
+      "rematch": "Autre bataille rapide",
+      "win_more": "Bataille gagnée ! Encore {{count}} épreuve(s) pour conquérir {{country}}. Unités perdues : {{n}}.",
+      "win_practice": "Bataille gagnée. Unités perdues : {{n}}.",
+      "obj_met": "Réussi",
+      "obj_missed": "Manqué",
+      "next_minigame": "Continuer vers le mini-jeu",
+      "next_conquest": "Prendre le pays"
+    },
+    "tour": {
+      "t0": "Ta première bataille",
+      "b0": "À chaque tour, tu donnes un ordre, puis l'ennemi répond. Voici le champ de bataille en quelques étapes.",
+      "t1": "Objectifs",
+      "b1": "Tu gagnes en battant l'armée ennemie ou en tenant le point stratégique pendant {{n}} tours. Perdre moins de 30 % de tes troupes donne une étoile bonus.",
+      "t2": "Ton armée",
+      "b2": "Chaque carte montre un type d'unité et son effectif. Certaines unités n'atteignent l'ennemi qu'à courte portée.",
+      "t3": "Les ordres",
+      "b3": "Attaquer fait tirer toutes les unités à portée. Défendre réduit les dégâts reçus. Avancer réduit la distance. Battre en retraite sauve tes troupes mais termine la bataille.",
+      "t4": "Capacités",
+      "b4": "Touche une capacité, puis donne un ordre : elle part avec cet ordre. Chaque capacité se recharge en quelques tours.",
+      "t5": "Terrain et moral",
+      "b5": "Le terrain donne un bonus de défense. Le moral monte quand tu gagnes les échanges ; un moral bas affaiblit tes tirs. Bonne chance, commandant !"
+    }
+  },
+  "hs": {
+    "choose": "Choisis ton héros",
+    "customize": "Personnaliser l'apparence",
+    "commander": "Commandant",
+    "no_name": "Commandant sans nom",
+    "conquered": "{{n}} pays conquis",
+    "page": "{{n}} / {{total}}",
+    "unlock": "Conquiers {{country}} pour débloquer",
+    "preview": "{{name}}, aperçu en pied",
+    "start": "Commencer l'aventure",
+    "face": "Visage",
+    "hair": "Cheveux",
+    "outfit": "Tenue",
+    "colors": "Couleurs",
+    "faces": {
+      "calm": "Calme",
+      "bold": "Audacieux",
+      "smile": "Sourire"
+    },
+    "hairs": {
+      "ponytail": "Queue-de-cheval",
+      "wavy": "Ondulés",
+      "short": "Courts",
+      "bob": "Carré",
+      "braid": "Tresse",
+      "curly": "Bouclés",
+      "buzz": "Coupe rase"
+    },
+    "headwear": {
+      "none": "Aucune",
+      "hijab": "Hijab",
+      "turban": "Turban",
+      "hat": "Chapeau de terrain"
+    },
+    "outfits": {
+      "ranger": "Ranger",
+      "vanguard": "Avant-garde",
+      "nomad": "Nomade",
+      "corsair": "Corsaire",
+      "tactical": "Tactique",
+      "tunisia": "Uniforme d'apparat tunisien",
+      "italy": "Uniforme d'apparat italien",
+      "france": "Uniforme d'apparat français",
+      "spain": "Uniforme d'apparat espagnol",
+      "egypt": "Uniforme d'apparat égyptien",
+      "japan": "Uniforme d'apparat japonais",
+      "morocco": "Uniforme d'apparat marocain"
+    },
+    "hero": {
+      "aria": "Aria",
+      "marco": "Marco",
+      "layla": "Layla",
+      "tariq": "Tariq",
+      "elena": "Elena",
+      "nour": "Nour",
+      "yuki": "Yuki",
+      "rafael": "Rafael",
+      "priya": "Priya",
+      "mateo": "Mateo",
+      "sasha": "Sasha",
+      "kenji": "Kenji",
+      "malik": "Malik"
+    },
+    "role": {
+      "aria": "Éclaireuse ranger",
+      "marco": "Capitaine d'avant-garde",
+      "layla": "Stratège de terrain",
+      "tariq": "Navigateur du désert",
+      "elena": "Corsaire des mers",
+      "nour": "Maréchale du ciel",
+      "yuki": "Tacticienne de l'ombre",
+      "rafael": "Commando de la jungle",
+      "priya": "Maîtresse des transmissions",
+      "mateo": "Cavalier des plaines",
+      "sasha": "Gardienne du givre",
+      "kenji": "Maître du sabre",
+      "malik": "Commando de terrain"
+    },
+    "color": {
+      "red": "Cramoisi",
+      "blue": "Bleu roi",
+      "navy": "Bleu marine",
+      "sand": "Sable",
+      "steel": "Acier",
+      "black": "Noir",
+      "green": "Vert forêt",
+      "saffron": "Safran",
+      "white": "Ivoire",
+      "purple": "Pourpre royal"
+    },
+    "painted_note": "D'autres visages, coiffures et tenues apparaîtront ici avec les nouvelles peintures.",
+    "perk_title": "Bonus de bataille",
+    "perk": {
+      "aria": "Tireurs d’élite +10 % d’attaque",
+      "marco": "Chars +10 % d’attaque",
+      "layla": "Médecin de terrain : les soins se rechargent 1 tour plus vite",
+      "tariq": "Né du désert : +15 % de défense dans les tempêtes de sable",
+      "elena": "Hélicoptères +10 % d’attaque",
+      "kenji": "Tir de soutien (frappe aérienne) rechargé 1 tour plus vite",
+      "malik": "Infanterie lourde +10 % d’attaque",
+      "nour": "Inspirante : +10 de moral au départ",
+      "yuki": "Tactique de l’ombre : +15 % de défense dans le brouillard, +10 % sous la pluie",
+      "rafael": "Infanterie +10 % d’attaque",
+      "priya": "Artillerie +10 % d’attaque",
+      "mateo": "Bombardement rechargé 1 tour plus vite",
+      "sasha": "Endurcie à l’hiver : +15 % de défense dans la neige"
+    },
+    "signature": "Look d’origine",
+    "variant": "Variante {{n}}",
+    "colors_fixed": "Les couleurs de ce héros font partie de la peinture.",
+    "name_placeholder": "Ton nom",
+    "name_label": "Nom du commandant",
+    "xp_label": "Expérience du héros",
+    "xp_next": "{{xp}} XP avant le niveau suivant",
+    "level_max": "Niveau maximum",
+    "outfit_level": "Se débloque au niveau {{n}} du héros"
+  },
+  "cs": {
+    "hub_sub": "Réussis tous les défis pour conquérir ce pays",
+    "battle": "Bataille",
+    "battle_desc": "Vaincs la garnison ennemie",
+    "quiz": "Quiz",
+    "quiz_desc": "Réponds à 5 questions",
+    "minigame_desc": "Un jeu traditionnel",
+    "done": "Terminé",
+    "start": "Commencer",
+    "locked": "Termine d'abord le défi précédent",
+    "progress": "{{n}} / {{total}}",
+    "score": "Score",
+    "question": "Question {{n}} / {{total}}",
+    "status": "Tour",
+    "time": "Temps"
+  },
+  "assist": {
+    "title": "Aide du conseiller",
+    "on": "Aide activée : adversaire plus faible et objectif plus facile. Aux cartes : +2 points, l'égalité compte comme une victoire et la meilleure carte brille.",
+    "off": "Aide désactivée : difficulté normale.",
+    "turn_on": "Activer l'aide",
+    "turn_off": "Jouer sans aide",
+    "pass": "Laissez-passer : {{n}} gemmes",
+    "pass_hint": "Toujours bloqué ? Un laissez-passer à {{n}} gemmes compte ce mini-jeu comme gagné.",
+    "offer": "Ton conseiller t'aidera à la prochaine tentative.",
+    "passed": "Laissez-passer utilisé : le mini-jeu compte comme gagné.",
+    "bonus_line": "Bonus du conseiller"
+  },
+  "shop": {
+    "title": "Boutique de gemmes",
+    "wallet": "gemmes",
+    "supplies": "Fournitures",
+    "heroes": "Recruter un héros en avance",
+    "buy": "Acheter · {{n}}",
+    "too_poor": "Pas assez de gemmes. Gagne des batailles et des défis du jour pour en obtenir.",
+    "bought": "{{item}} acheté.",
+    "recruited": "{{hero}} rejoint ton escouade !",
+    "owned": "En stock : {{n}}",
+    "no_heroes": "Tous les héros ont déjà rejoint ton escouade.",
+    "note": "Les gemmes se gagnent uniquement en jouant : batailles, objectifs et défis du jour.",
+    "item": {
+      "gold": {
+        "name": "Coffre d'or",
+        "desc": "Échange des gemmes contre {{gold}} pièces d’or pour recruter et rechercher."
+      },
+      "banner": {
+        "name": "Bannière de guerre",
+        "desc": "+{{morale}} de moral au début de ta prochaine bataille."
+      },
+      "scroll": {
+        "name": "Parchemin de sagesse",
+        "desc": "Dans un quiz, recharge une fois 50/50, passer et indice.",
+        "use": "Parchemin ({{n}})",
+        "used": "Aides rechargées !"
+      }
+    }
+  },
+  "arcade": {
+    "title": "Salle des mini-jeux",
+    "intro": "Rejoue autant que tu veux tous les mini-jeux déjà ouverts. Ces parties d'entraînement ne changent pas ta campagne. Ouverts : {{n}} / {{total}}.",
+    "play": "Jouer",
+    "locked": "S'ouvre avec {{country}}"
+  },
+  "story": {
+    "title": "Histoire",
+    "next": "Suivant",
+    "skip": "Passer",
+    "done": "En route",
+    "regent": "Vexar, le Régent des Ombres",
+    "host": "Commandant de {{country}}",
+    "narrator": "Chronique",
+    "citadel": "Citadelle des Ombres",
+    "prologue": {
+      "0": "Une brume grise se répand sur le monde. Partout où elle passe, les peuples oublient leurs chants, leurs jeux et leur histoire.",
+      "1": "Je suis Vexar, le Régent des Ombres. Un monde sans mémoire est un monde qui obéit. Chaque nation pliera sous mon Voile."
+    },
+    "TUN": {
+      "in_0": "Qui va là ? La brume embrouille mon esprit... Je sais seulement qu'aucun étranger ne traverse la Tunisie sans combattre !",
+      "in_1": "Nous sommes là pour lever le Voile, commandant. Passe trois épreuves avec nous : une bataille, un quiz sur ton pays et une partie de {{game}}. Alors tu te souviendras de qui tu es.",
+      "out_0": "La brume se lève... Je me souviens des souks, des oliveraies, des cartes qui claquent sur la table ! Merci, {{hero}}.",
+      "out_1": "Bon retour parmi nous, commandant. Une nation se souvient. Il en reste beaucoup."
+    },
+    "ITA": {
+      "in_0": "Les ruines d'Italie sont muettes. Je ne me souviens même plus du goût de la cuisine de ma grand-mère. Partez, ou affrontez mes légions !",
+      "in_1": "Alors aidons-toi à t'en souvenir. Un combat loyal, un quiz sur ton pays et une partie de {{game}}.",
+      "out_0": "Je me souviens ! Les places, les chansons, les longs déjeuners du dimanche. Ma flotte navigue avec vous.",
+      "out_1": "Une nation de plus se souvient. Le Voile s'amincit."
+    },
+    "FRA": {
+      "in_0": "En France, les cloches des villages se sont tues. La brume murmure que vous êtes l'ennemi.",
+      "in_1": "La brume ment. Trois épreuves, et les cloches sonneront à nouveau.",
+      "out_0": "Les cloches sonnent ! Je me souviens de chaque fête de village. Nos pilotes voleront à vos côtés.",
+      "out_1": "Ça ne va pas plaire à Vexar. Tant mieux."
+    },
+    "ESP": {
+      "in_0": "Ma forteresse tient toujours, mais j'ai oublié pourquoi je la garde. Prouve ta valeur, étranger.",
+      "in_1": "L'Espagne ne t'a pas oublié. Nous t'aiderons à te souvenir, une épreuve après l'autre.",
+      "out_0": "Je me souviens maintenant pourquoi je garde cette forteresse : pour protéger les histoires de notre peuple, pas pour les cacher.",
+      "out_1": "Alors garde-les bien, mon ami. Nous continuons notre route."
+    },
+    "EGY": {
+      "in_0": "Les pierres du temple murmurent un nom : Vexar. Il a promis que le Nil ne se souviendrait que de lui.",
+      "in_1": "Alors nous rendrons au fleuve ses histoires.",
+      "in_2": "Tu es venu de loin, petit commandant. Mais les sables d'Égypte appartiennent désormais à mon Voile.",
+      "out_0": "Les pierres parlent à nouveau, et elles parlent de mes ancêtres, pas de Vexar.",
+      "out_1": "Un de ses bastions est tombé. Il va nous surveiller de près maintenant."
+    },
+    "JPN": {
+      "in_0": "Le sanctuaire est enveloppé de brouillard. La discipline est tout ce qui me reste... et elle me dit de vous arrêter.",
+      "in_1": "La discipline fait aussi partie de ta mémoire. Montre-nous, et nous te montrerons le reste.",
+      "in_2": "Chaque nation que tu libères affaiblit mon Voile. Cela s'arrête ici.",
+      "out_0": "Le brouillard a quitté le sanctuaire. Je te dois mon honneur, {{hero}}.",
+      "out_1": "Tu ne nous dois rien. Ne nous oublie plus, c'est tout."
+    },
+    "RUS": {
+      "in_0": "La neige couvre les plaines et la brume couvre mes pensées. Seul le froid semble réel.",
+      "in_1": "Tiens bon, commandant. La chaleur revient avec la mémoire.",
+      "in_2": "Fais demi-tour maintenant, et je laisserai peut-être ton escouade garder ses propres souvenirs.",
+      "out_0": "Je sens la chaleur revenir. Je me souviens des histoires racontées près du poêle en hiver.",
+      "out_1": "Le Voile se fissure. Deux routes s'ouvrent devant nous, et toutes deux mènent au Régent."
+    },
+    "BRA": {
+      "in_0": "La jungle s'est tue. Plus de tambours, plus de football dans les rues. Quelque chose ne va pas.",
+      "in_1": "Ramenons le rythme. Bataille, quiz, puis {{game}} !",
+      "out_0": "Écoute ! Les tambours sont revenus ! Le Brésil danse à nouveau.",
+      "out_1": "Garde-moi une danse pour quand tout sera fini."
+    },
+    "IND": {
+      "in_0": "Les portes de la forteresse sont scellées, et mon esprit aussi. Je ne distingue plus l'ami de l'ennemi.",
+      "in_1": "Nous sommes des amis, commandant. Les épreuves le prouveront.",
+      "out_0": "Les portes sont ouvertes, et mon esprit aussi. Pardonnez-moi, mes amis.",
+      "out_1": "Il n'y a rien à pardonner. La brume a trompé tout le monde."
+    },
+    "MEX": {
+      "in_0": "Les marches de la pyramide sont vides. Les couleurs de la fête ont viré au gris.",
+      "in_1": "Les couleurs sont toujours là. Nous allons les retrouver ensemble.",
+      "out_0": "Les couleurs sont revenues ! Rouge, or, vert... la fête continuera.",
+      "out_1": "C'est la victoire la plus éclatante jusqu'ici."
+    },
+    "ARG": {
+      "in_0": "Du vent sur les montagnes, et rien dans mon cœur. Le Régent m'a dit qu'ainsi je n'aurais plus mal.",
+      "in_1": "Oublier, ce n'est pas la paix. Joue avec nous jusqu'au bout, et tu verras.",
+      "in_2": "Jolies épreuves, jolis jeux. Mais j'ai toujours un coup d'avance.",
+      "out_0": "Se souvenir fait mal... mais ces souvenirs sont à moi. Merci.",
+      "out_1": "La mémoire fait parfois mal. Elle vaut quand même la peine d'être gardée."
+    },
+    "MAR": {
+      "in_0": "Les murs de la kasbah sont hauts, et la brume plus haute encore. Rebrousse chemin, voyageur.",
+      "in_1": "Nous sommes venus de trop loin pour reculer. Trois épreuves, commandant.",
+      "in_2": "Libère cette terre si tu le peux. Ma citadelle attend quiconque sera assez fou pour venir.",
+      "out_0": "La kasbah brille à nouveau. Et je sais maintenant où se cache Vexar : dans sa Citadelle des Ombres.",
+      "out_1": "C'est donc là-bas que tout se terminera, une fois chaque nation libérée."
+    },
+    "finale": {
+      "call": "Ainsi, chaque nation se souvient. Viens dans ma Citadelle des Ombres, {{hero}}. Finissons-en.",
+      "in_0": "La Citadelle des Ombres se dresse au-dessus des nuages, enveloppée dans les derniers lambeaux de brume.",
+      "in_1": "Douze nations se souviennent grâce à toi. Je ferai oublier ton nom au monde entier.",
+      "in_2": "Tous les amis que nous avons rencontrés sont derrière nous, Vexar. Ton Voile prend fin aujourd'hui.",
+      "out_0": "Impossible... le Voile... se dissipe...",
+      "out_1": "Les derniers lambeaux de brume s'échappent de la citadelle et fondent au soleil. Partout dans le monde, les peuples retrouvent leurs chants, leurs jeux et leurs histoires.",
+      "out_2": "C'est fini. Allons maintenant rendre visite à nos amis, sans bataille cette fois.",
+      "go": "Affronter le Régent des Ombres",
+      "epilogue": "Voir la fin",
+      "won_text": "Vexar est vaincu et le Voile a disparu. Le monde entier se souvient !",
+      "lost_text": "Le Régent garde sa citadelle pour l'instant. Renforce ton armée et reviens."
+    }
+  },
+  "hero": {
+    "level_up": "{{hero}} passe au niveau {{n}} !",
+    "outfit_unlocked": "Nouvelle tenue pour {{hero}} : {{outfit}}"
+  }
+}

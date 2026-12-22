@@ -1,0 +1,73 @@
+/*
+ * Design tokens — palette from spec §7.2, extended with depth/glass shades for the premium UI.
+ * Every color used by the UI comes from here; Three.js mirrors them in core/palette.ts.
+ */
+:root {
+  --charcoal: #0e1116;
+  --charcoal-2: #141922;
+  --steel: #2a3441;
+  --steel-2: #364252;
+  --steel-glass: rgba(26, 33, 44, 0.72);
+  --gold: #c9a24a;
+  --gold-light: #e6c77a;
+  --gold-dim: rgba(201, 162, 74, 0.35);
+  --green: #5c7a3a;
+  --green-bright: #7fa650;
+  --red: #b03a3a;
+  --blue: #3e7cb1;
+  --amber: #e8863a;
+  --ivory: #ede6d6;
+  --gray: #9aa3ad;
+
+  --font-title: 'Rajdhani', 'Montserrat', system-ui, sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-arabic: 'Tajawal', 'Cairo', 'Segoe UI', sans-serif;
+
+  --text-scale: var(--text-user, 1);
+  --fs-xs: calc(0.75rem * var(--text-scale));
+  --fs-sm: calc(0.875rem * var(--text-scale));
+  --fs-md: calc(1rem * var(--text-scale));
+  --fs-lg: calc(1.25rem * var(--text-scale));
+  --fs-xl: calc(1.75rem * var(--text-scale));
+  --fs-2xl: calc(2.5rem * var(--text-scale));
+  --fs-hero: calc(clamp(3rem, 9vw, 7.5rem) * var(--text-scale));
+
+  --radius: 4px;
+  --radius-lg: 10px;
+  --shadow: 0 10px 40px rgba(0, 0, 0, 0.55);
+  --glow-gold: 0 0 24px rgba(230, 199, 122, 0.35);
+
+  --t-fast: 150ms;
+  --t-med: 240ms;
+  --t-slow: 300ms;
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --touch: 44px;
+}
+
+/* Arabic: larger body size for legibility (spec §7.5) */
+:root[lang='ar'] {
+  --font-title: 'Tajawal', 'Cairo', sans-serif;
+  --font-body: 'Tajawal', 'Cairo', sans-serif;
+  --text-scale: calc(var(--text-user, 1) * 1.08);
+}
+
+/* High-contrast accessibility mode */
+:root.hc {
+  --steel-glass: rgba(0, 0, 0, 0.92);
+  --gray: #d8dde2;
+  --gold: #ffd36b;
+  --ivory: #ffffff;
+}
+
+/* Color-blind safe remap (deuteranopia/protanopia): green→blue, red→orange */
+:root.cb {
+  --green: #2f6db5;
+  --green-bright: #4d8fd9;
+  --red: #d9822b;
+}
+
+:root.reduced-motion {
+  --t-fast: 0ms;
+  --t-med: 0ms;
+  --t-slow: 0ms;
+}

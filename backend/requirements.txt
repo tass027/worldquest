@@ -1,0 +1,11 @@
+# WorldQuest backend — pinned to compatible minor ranges.
+Django>=5.1,<5.3
+djangorestframework>=3.15,<3.17
+djangorestframework-simplejwt>=5.3,<5.6
+channels>=4.1,<4.4
+channels-redis>=4.2,<4.4
+daphne>=4.1,<4.3
+django-cors-headers>=4.4,<4.8
+dj-database-url>=2.2,<3.1
+psycopg[binary]>=3.2,<3.4
+whitenoise>=6.7,<6.12

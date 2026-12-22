@@ -1,0 +1,6 @@
+{
+  "_comment": "Country host shown on the country, quiz and mini-game screens, and the enemy commander met in its battle. Values are folders under assets/enemies/ (commander_<n>/body and /portrait).",
+  "TUN": "commander_1", "ITA": "commander_2", "FRA": "commander_4", "ESP": "commander_5",
+  "EGY": "commander_6", "JPN": "commander_7", "RUS": "commander_8", "BRA": "commander_3",
+  "IND": "commander_6", "MEX": "commander_2", "ARG": "commander_4", "MAR": "commander_1"
+}
