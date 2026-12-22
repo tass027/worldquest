@@ -27,6 +27,46 @@ export interface GlobeEvents {
   onSelect?: (geo: GeoCountry) => void;
 }
 
+/** Triangles of each playable country, kept so later openings of the map skip the computation. */
+const fillPositions = new Map<string, Float32Array>();
+
+function fillPositionsOf(gc: GeoCountry): Float32Array {
+  let pos = fillPositions.get(gc.id);
+  if (!pos) {
+    const tris = gc.rings.map((ring) => triangulateRing(ring));
+    pos = new Float32Array(tris.reduce((n, t) => n + (t.length / 2) * 3, 0));
+    let k = 0;
+    for (const tri of tris) for (let i = 0; i < tri.length; i += 2, k += 3) pos.set(latLonToXYZ(tri[i + 1], tri[i], R * 1.003), k);
+    fillPositions.set(gc.id, pos);
+  }
+  return pos;
+}
+
+/** Outline segments (pairs of points) of the given countries. */
+function borderPositions(list: GeoCountry[], r: number): Float32Array {
+  const pos = new Float32Array(list.reduce((n, c) => n + c.rings.reduce((m, ring) => m + (ring.length / 2) * 6, 0), 0));
+  let k = 0;
+  for (const c of list) for (const ring of c.rings) {
+    const n = ring.length;
+    const start = k;
+    for (let i = 0; i < n; i += 2, k += 6) {
+      const p = latLonToXYZ(ring[i + 1], ring[i], r);
+      pos.set(p, k);
+      pos.set(p, i ? k - 3 : start + (n / 2) * 6 - 3); // also the end of the previous segment
+    }
+  }
+  return pos;
+}
+
+const borderMaterial = (color: number, opacity: number) =>
+  new THREE.LineBasicMaterial({ color, transparent: true, opacity, depthWrite: false });
+const ringMaterial = () => new THREE.MeshBasicMaterial({
+  color: PALETTE.goldLight, transparent: true, opacity: 0.9, side: THREE.DoubleSide, depthWrite: false, blending: THREE.AdditiveBlending,
+});
+
+/** Lets the browser handle input and draw before the next piece of work. */
+const breathe = () => new Promise<void>((ok) => { setTimeout(ok); });
+
 const v3 = (lat: number, lon: number, r: number) => new THREE.Vector3(...latLonToXYZ(lat, lon, r));
 
 export class GlobeView implements View {
@@ -43,6 +83,9 @@ export class GlobeView implements View {
   private rings = new Map<string, THREE.Mesh>();
   private hoverLine: THREE.LineSegments | null = null;
   private geo: GeoCountry[] = [];
+  private states: Record<string, CountryState> = {};
+  private loaded = false;
+  private disposed = false;
   private sun = new THREE.Vector3(1, 0, 0);
   private sunTimer = 0;
   private dom: HTMLCanvasElement;
@@ -123,9 +166,11 @@ export class GlobeView implements View {
     this.scene.add(atmo);
     this.addStars(p.tier === 'low' ? 1500 : 4000);
 
+    this.addStandIns();
+
     this.updateSun();
     this.listen();
-    this.ready = Promise.all([...loads, this.loadBorders()]).then(() => undefined);
+    this.ready = Promise.all([...loads, this.loadBorders()]).then(() => { this.loaded = true; });
   }
 
   private addStars(n: number): void {
@@ -158,32 +203,48 @@ export class GlobeView implements View {
 
   private async loadBorders(): Promise<void> {
     this.geo = await loadCountries();
-    const pts: number[] = [];
-    const gamePts: number[] = [];
-    for (const c of this.geo) {
-      const target = COUNTRY_BY_ID[c.id] ? gamePts : pts;
-      for (const ring of c.rings) {
-        for (let i = 0; i < ring.length; i += 2) {
-          const j = (i + 2) % ring.length;
-          target.push(...latLonToXYZ(ring[i + 1], ring[i], R * 1.0015), ...latLonToXYZ(ring[j + 1], ring[j], R * 1.0015));
-        }
-      }
-    }
-    const mk = (arr: number[], color: number, opacity: number) => {
+    await breathe();
+    if (this.disposed) return;
+    const mk = (list: GeoCountry[], color: number, opacity: number) => {
       const g = new THREE.BufferGeometry();
-      g.setAttribute('position', new THREE.Float32BufferAttribute(arr, 3));
-      const l = new THREE.LineSegments(g, new THREE.LineBasicMaterial({ color, transparent: true, opacity, depthWrite: false }));
+      g.setAttribute('position', new THREE.BufferAttribute(borderPositions(list, R * 1.0015), 3));
+      const l = new THREE.LineSegments(g, borderMaterial(color, opacity));
       l.renderOrder = 2;
       this.scene.add(l);
     };
-    mk(pts, PALETTE.ivory, 0.22);
-    mk(gamePts, PALETTE.goldLight, 0.75);
+    mk(this.geo.filter((c) => !COUNTRY_BY_ID[c.id]), PALETTE.ivory, 0.22);
+    mk(this.geo.filter((c) => COUNTRY_BY_ID[c.id]), PALETTE.goldLight, 0.75);
+    // One country at a time: triangulating all of them in one go would freeze the page.
+    for (const c of this.geo) {
+      if (!COUNTRY_BY_ID[c.id]) continue;
+      await breathe();
+      if (this.disposed) return;
+      fillPositionsOf(c);
+    }
+  }
+
+  /**
+   * Hidden, empty stand-ins for what appears once the borders are loaded, so the engine compiles
+   * those shaders with the rest instead of freezing when the countries show up.
+   */
+  private addStandIns(): void {
+    const g = new THREE.BufferGeometry();
+    g.setAttribute('position', new THREE.BufferAttribute(new Float32Array(9), 3));
+    g.setAttribute('normal', new THREE.BufferAttribute(new Float32Array(9), 3));
+    const line = new THREE.BufferGeometry();
+    line.setAttribute('position', new THREE.BufferAttribute(new Float32Array(6), 3));
+    for (const o of [new THREE.Mesh(g, this.fillMaterial()), new THREE.Mesh(g, ringMaterial()), new THREE.LineSegments(line, borderMaterial(PALETTE.ivory, 0.22))]) {
+      o.visible = false;
+      this.scene.add(o);
+    }
   }
 
   /** Creates or updates the fill + ring for each playable country. */
   setStates(states: Record<string, CountryState>): void {
+    this.states = states;
     const run = () => {
-      for (const [id, st] of Object.entries(states)) {
+      if (this.disposed) return;
+      for (const [id, st] of Object.entries(this.states)) {
         let mesh = this.fills.get(id);
         if (!mesh) {
           const gc = this.geo.find((g) => g.id === id);
@@ -198,26 +259,24 @@ export class GlobeView implements View {
         this.setRing(id, st === 'available');
       }
     };
-    if (this.geo.length) run();
+    if (this.loaded) run();
     else void this.ready.then(run);
   }
 
   private buildFill(gc: GeoCountry): THREE.Mesh {
-    const pos: number[] = [];
-    for (const ring of gc.rings) {
-      const tri = triangulateRing(ring);
-      for (let i = 0; i < tri.length; i += 2) pos.push(...latLonToXYZ(tri[i + 1], tri[i], R * 1.003));
-    }
     const g = new THREE.BufferGeometry();
-    g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3));
+    g.setAttribute('position', new THREE.BufferAttribute(fillPositionsOf(gc), 3));
     g.computeVertexNormals();
-    const mat = new THREE.ShaderMaterial({
+    const m = new THREE.Mesh(g, this.fillMaterial());
+    m.renderOrder = 4;
+    return m;
+  }
+
+  private fillMaterial(): THREE.ShaderMaterial {
+    return new THREE.ShaderMaterial({
       vertexShader: fillVertex, fragmentShader: fillFragment, transparent: true, depthWrite: false, side: THREE.DoubleSide,
       uniforms: { uState: { value: 0 }, uTime: { value: 0 }, uColor: { value: new THREE.Color(PALETTE.gold) }, uHover: { value: 0 }, sunDir: { value: this.sun } },
     });
-    const m = new THREE.Mesh(g, mat);
-    m.renderOrder = 4;
-    return m;
   }
 
   private setRing(id: string, on: boolean): void {
@@ -230,7 +289,7 @@ export class GlobeView implements View {
       const c = COUNTRY_BY_ID[id];
       ring = new THREE.Mesh(
         new THREE.RingGeometry(0.03, 0.036, 64),
-        new THREE.MeshBasicMaterial({ color: PALETTE.goldLight, transparent: true, opacity: 0.9, side: THREE.DoubleSide, depthWrite: false, blending: THREE.AdditiveBlending }),
+        ringMaterial(),
       );
       const p = v3(c.lat, c.lon, R * 1.006);
       ring.position.copy(p);
@@ -455,6 +514,7 @@ export class GlobeView implements View {
   }
 
   dispose(): void {
+    this.disposed = true;
     for (const [t, type, fn] of this.listeners) t.removeEventListener(type, fn);
     this.scene.traverse((o) => {
       const m = o as THREE.Mesh;

@@ -40,6 +40,9 @@ const GradeShader = {
     }`,
 };
 
+/** Draw anyway after this long, even if a driver never reports its shaders as ready. */
+const WARM_LIMIT_MS = 8000;
+
 class Engine {
   renderer!: THREE.WebGLRenderer;
   private composer: EffectComposer | null = null;
@@ -50,6 +53,8 @@ class Engine {
   private view: View | null = null;
   private clock = new THREE.Clock();
   private running = false;
+  /** Set while the shaders of a new view are still compiling (see `warmUp`): time limit for the wait. */
+  private warmUntil = 0;
   private container!: HTMLElement;
   /** Time multiplier for slow-motion on decisive hits. */
   timeScale = 1;
@@ -93,6 +98,7 @@ class Engine {
     this.timeScale = 1;
     this.buildComposer(view);
     this.resize();
+    this.warmUp(view);
     this.container.style.visibility = 'visible';
     if (!this.running) {
       this.running = true;
@@ -104,6 +110,7 @@ class Engine {
   hide(): void {
     this.view?.dispose();
     this.view = null;
+    this.warmUntil = 0;
     if (this.ok) {
       this.renderer.setAnimationLoop(null);
       this.container.style.visibility = 'hidden';
@@ -138,6 +145,46 @@ class Engine {
     this.composer = composer;
   }
 
+  /**
+   * Starts compiling every shader of the view and its post passes without waiting for the result, so
+   * the page keeps responding. The first image is drawn by `frame()` once they are ready. Programs
+   * depend on the render target they draw to, so scene and passes are compiled as `frame()` uses them.
+   */
+  private warmUp(view: View): void {
+    const r = this.renderer;
+    r.setRenderTarget(null);
+    r.clear(); // the previous view's last image must not stay on screen
+    if (this.composer) {
+      r.setRenderTarget(this.composer.readBuffer);
+      r.compile(view.scene, view.camera);
+      const { bloom, grade } = this;
+      if (bloom && grade) {
+        const quads = [bloom.materialHighPassFilter, ...bloom.separableBlurMaterials, bloom.compositeMaterial, bloom.blendMaterial, grade.material];
+        this.compileQuads(quads, view.camera);
+      }
+      r.setRenderTarget(null);
+    } else r.compile(view.scene, view.camera);
+    this.warmUntil = performance.now() + WARM_LIMIT_MS;
+  }
+
+  private compileQuads(materials: THREE.Material[], camera: THREE.Camera): void {
+    const g = new THREE.BufferGeometry();
+    g.setAttribute('position', new THREE.BufferAttribute(new Float32Array(9), 3));
+    g.setAttribute('uv', new THREE.BufferAttribute(new Float32Array(6), 2));
+    const scene = new THREE.Scene();
+    for (const m of materials) scene.add(new THREE.Mesh(g, m));
+    this.renderer.compile(scene, camera);
+  }
+
+  /** True while the first image has to wait for shaders. */
+  private stillWarming(): boolean {
+    if (!this.warmUntil) return false;
+    const ready = (this.renderer.info.programs ?? []).every((p) => (p as unknown as { isReady(): boolean }).isReady());
+    if (!ready && performance.now() < this.warmUntil) return true;
+    this.warmUntil = 0;
+    return false;
+  }
+
   setDofFocus(focus: number): void {
     if (this.bokeh) (this.bokeh.uniforms as Record<string, THREE.IUniform>).focus.value = focus;
   }
@@ -158,6 +205,11 @@ class Engine {
   private frame(): void {
     const v = this.view;
     if (!v) return;
+    if (this.stillWarming()) {
+      this.clock.getDelta();
+      v.update(0, this.clock.elapsedTime); // keeps the camera, and so the HTML pins, in place
+      return;
+    }
     const dt = Math.min(0.05, this.clock.getDelta()) * this.timeScale;
     const time = this.clock.elapsedTime;
     v.update(dt, time);
